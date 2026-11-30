@@ -189,3 +189,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2611.34923,2026-11-27,Mixture-of-Loops Transformer,cs.LG;cs.CL,65,ozetler/2026/11/2026-11-27.md
 2611.34466,2026-11-27,EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts,cs.AI,19,ozetler/2026/11/2026-11-27.md
 2611.30965,2026-11-27,Beyond Self-Consistency: Recursive Self-Improvement at Test Time,cs.CL;cs.AI;cs.LG,15,ozetler/2026/11/2026-11-27.md
+2611.34051,2026-11-30,Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability,cs.CL;cs.LG,140,ozetler/2026/11/2026-11-30.md
+2611.34813,2026-11-30,Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models,cs.CV;cs.AI;cs.LG;cs.MM,71,ozetler/2026/11/2026-11-30.md
+2611.31619,2026-11-30,What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models,cs.LG;stat.ME,60,ozetler/2026/11/2026-11-30.md
+2611.34852,2026-11-30,DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents,cs.CL;cs.AI,21,ozetler/2026/11/2026-11-30.md
