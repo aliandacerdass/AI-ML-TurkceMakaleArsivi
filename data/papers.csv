@@ -193,3 +193,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2611.34813,2026-11-30,Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models,cs.CV;cs.AI;cs.LG;cs.MM,71,ozetler/2026/11/2026-11-30.md
 2611.31619,2026-11-30,What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models,cs.LG;stat.ME,60,ozetler/2026/11/2026-11-30.md
 2611.34852,2026-11-30,DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents,cs.CL;cs.AI,21,ozetler/2026/11/2026-11-30.md
+2611.24578,2026-12-01,BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization,cs.CV;cs.AI,87,ozetler/2026/12/2026-12-01.md
+2611.37375,2026-12-01,LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model,cs.LG;cs.CL;cs.CV,47,ozetler/2026/12/2026-12-01.md
+2611.34703,2026-12-01,Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning,cs.LG;cs.AI,40,ozetler/2026/12/2026-12-01.md
+2611.34646,2026-12-01,REE: A Scientific Research Entrance Exam for AI Agents,cs.AI,31,ozetler/2026/12/2026-12-01.md

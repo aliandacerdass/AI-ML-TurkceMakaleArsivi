@@ -2,6 +2,10 @@
 
 > Bu dosya `scripts/build_index.py` tarafından otomatik üretilir. Elle düzenlemeyin.
 
+## Aralık 2026
+
+- [1 Aralık 2026](ozetler/2026/12/2026-12-01.md) · Günlük · 4 makale
+
 ## Kasım 2026
 
 - [30 Kasım 2026](ozetler/2026/11/2026-11-30.md) · Günlük · 4 makale
