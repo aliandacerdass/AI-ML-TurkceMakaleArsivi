@@ -197,3 +197,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2611.37375,2026-12-01,LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model,cs.LG;cs.CL;cs.CV,47,ozetler/2026/12/2026-12-01.md
 2611.34703,2026-12-01,Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning,cs.LG;cs.AI,40,ozetler/2026/12/2026-12-01.md
 2611.34646,2026-12-01,REE: A Scientific Research Entrance Exam for AI Agents,cs.AI,31,ozetler/2026/12/2026-12-01.md
+2611.38800,2026-12-02,AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?,cs.AI;cs.CV,107,ozetler/2026/12/2026-12-02.md
+2611.34821,2026-12-02,LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?,cs.LG,94,ozetler/2026/12/2026-12-02.md
+2611.36464,2026-12-02,"EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",cs.AI,83,ozetler/2026/12/2026-12-02.md
+2611.38132,2026-12-02,Skill-Venus: Towards Agent-Oriented Skill Search,cs.CL;cs.AI;cs.IR,78,ozetler/2026/12/2026-12-02.md

@@ -5,13 +5,13 @@ arXiv'in **cs.LG** (makine öğrenmesi) ve **cs.AI** (yapay zekâ) kategorilerin
 ## Son 7 gün
 
 <!-- SON7 -->
+- [2 Aralık 2026](ozetler/2026/12/2026-12-02.md) · Günlük · 4 makale
 - [1 Aralık 2026](ozetler/2026/12/2026-12-01.md) · Günlük · 4 makale
 - [30 Kasım 2026](ozetler/2026/11/2026-11-30.md) · Günlük · 4 makale
 - [29 Kasım 2026](ozetler/2026/11/2026-11-29.md) · Derin okuma · Derin Okuma: Rewirable Circuits in Transformers with Loom Attention
 - [28 Kasım 2026](ozetler/2026/11/2026-11-28.md) · Haftalık özet · Haftanın Özeti
 - [27 Kasım 2026](ozetler/2026/11/2026-11-27.md) · Günlük · 4 makale
 - [26 Kasım 2026](ozetler/2026/11/2026-11-26.md) · Günlük · 5 makale
-- [25 Kasım 2026](ozetler/2026/11/2026-11-25.md) · Günlük · 5 makale
 
 Son başarılı çalışma: **1 Aralık 2026** · Tüm günler: [ARSIV.md](ARSIV.md)
 <!-- /SON7 -->

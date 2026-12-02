@@ -47,6 +47,7 @@
 | context window | bağlam penceresi | |
 | continual learning | sürekli öğrenme | Yeni görevleri sırayla öğrenirken eskileri korumaya çalışma |
 | contrastive learning | karşıtsal öğrenme | Benzer örnekleri yaklaştırıp farklıları uzaklaştıran eğitim |
+| control experiment | kontrol deneyi | Yalnızca incelenen etkiyi dışarıda bırakıp kıyaslama için yapılan eşleştirilmiş deney |
 | counterfactual | karşıolgusal | "Şöyle olsaydı ne olurdu" türü akıl yürütme |
 | credit assignment | kredi ataması | Sonuçtaki başarının hangi adıma ya da token'a ait olduğunu belirleme |
 | critic | eleştirmen | Pekiştirmeli öğrenmede değer tahmini yapan bileşen |
@@ -108,6 +109,7 @@
 | manipulation | nesne kavrama-taşıma | Robotikte |
 | memory | bellek | Ajanın oturumlar arası sakladığı bilgi |
 | memory traffic | bellek trafiği | Hesaplama sırasında bellekten okunan ve belleğe yazılan veri miktarı |
+| meta-skill | üst beceri | Ajanın başka becerileri bulup yüklemesini sağlayan beceri |
 | metacognition | üstbiliş | Sistemin kendi bilgisini ve sürecini izleyip düzenlemesi |
 | mixture of experts (MoE) | uzmanlar karışımı | |
 | model merging | model birleştirme | Ayrı modellerin parametrelerini doğrudan birleştirerek tek model elde etme |
@@ -174,6 +176,7 @@
 | self-rewriting | öz-yeniden yazma | Modelin kendi ağırlıklarını kendi akıl yürütmesiyle düzenlemesi |
 | self-training | öz-eğitim | Modelin kendi ürettiği veriyle eğitilmesi |
 | simulated annealing | benzetimli tavlama | Sıcaklık düşürerek eniyileme çözümü arayan olasılıksal yöntem |
+| skill search | beceri araması | Ajanın görev sırasında beceri deposundan uygun beceriyi bulması |
 | soft prompt | yumuşak istem | Modele girdi olarak verilen, öğrenilebilir sürekli vektör dizisi |
 | sparse autoencoder (SAE) | seyrek otokodlayıcı | Aktivasyonları az sayıda yorumlanabilir özelliğe ayıran model |
 | spatial reasoning | uzamsal akıl yürütme | Nesnelerin konumu, ilişkisi ve hareketi hakkında akıl yürütme |
