@@ -194,6 +194,7 @@
 | supervised fine-tuning (SFT) | denetimli ince ayar | Etiketli ya da seçilmiş örneklerle ince ayar |
 | supervised learning | denetimli öğrenme | |
 | surface normal map | yüzey normal haritası | Her pikselde yüzeyin baktığı yönü gösteren görüntü |
+| survey | derleme çalışması | Bir alandaki çalışmaları toplayıp sınıflayan makale |
 | sycophancy | dalkavukluk | Modelin doğruluk yerine kullanıcıya hoş görüneni söylemesi |
 | test-time training (TTT) | test zamanı eğitimi | Çıkarım sırasında model ağırlıklarının güncellenmesi |
 | text-to-image generation | metinden görüntü üretimi | Metin açıklamasından görüntü oluşturma |
@@ -209,6 +210,7 @@
 | value function | değer fonksiyonu | Bir durumdan beklenen toplam ödülü tahmin eden fonksiyon |
 | verifiable reward | doğrulanabilir ödül | Doğruluğu programla kontrol edilebilen ödül |
 | verifier | doğrulayıcı | Bir çıktının doğruluğunu kontrol eden bileşen |
+| video generation model | video üretim modeli | Metin veya görüntü gibi girdilerden video üreten model |
 | vision-language model (VLM) | görü-dil modeli | |
 | vision-language-action model (VLA) | görü-dil-eylem modeli | Görüntü ve talimattan robot eylemi üreten model |
 | weight sharing | ağırlık paylaşımı | Birden fazla bağlantının aynı ağırlık değerini kullanması |
