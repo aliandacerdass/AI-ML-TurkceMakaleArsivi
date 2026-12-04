@@ -15,6 +15,7 @@
 | denoising | gürültü giderme | Difüzyon ve akış modellerinde örneği adım adım temizleme |
 | diffusion language model | difüzyon dil modeli | Metni soldan sağa değil, gürültü gidererek bloklar hâlinde üreten dil modeli |
 | dimensionality reduction | boyut indirgeme | Veriyi daha az sayıda özellikle temsil etme |
+| distribution matching | dağılım eşleştirme | İki olasılık dağılımını birbirine yaklaştırma |
 | distribution shift | dağılım kayması | Test verisinin eğitim verisinden farklılaşması |
 | doubly stochastic matrix | çift stokastik matris | Her satır ve sütun toplamı 1 olan, negatif olmayan matris |
 | downscaling | çözünürlük artırma | Kaba ölçekli veriden yüksek çözünürlüklü alan türetme (hava modellemede) |
@@ -66,6 +67,7 @@
 | evaluation | değerlendirme | |
 | fact-checking | doğruluk denetimi | Bir ifadenin kaynağa göre doğru olup olmadığını kontrol etme |
 | feed-forward network | ileri beslemeli ağ | Girdiyi katmanlardan tek yönde geçiren sinir ağı bölümü |
+| few-step generator | az adımlı üreteç | Birkaç adımda çıktı üreten difüzyon tabanlı model |
 | fine-tuning | ince ayar | |
 | forgetting | unutma | Yeni öğrenirken eski bilginin kaybolması |
 | forward pass | ileri geçiş | Girdinin modelden bir kez geçirilip çıktı hesaplanması |
