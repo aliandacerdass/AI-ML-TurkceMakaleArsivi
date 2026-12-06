@@ -170,6 +170,7 @@
 | rollout | yanıt üretimi | Pekiştirmeli öğrenmede modelin örnek çıktı üretmesi |
 | router | yönlendirici | Girdiyi uygun modüle ya da yapılandırmaya yönlendiren bileşen |
 | rubric | puanlama ölçütü | Değerlendirmede kullanılan koşul listesi |
+| sandbox | kum havuzu | Ajanın eylemlerini sınırlayan yalıtılmış çalışma ortamı |
 | scaling law | ölçekleme yasası | |
 | second-order optimizer | ikinci mertebe optimize edici | Eğrilik bilgisini de kullanan optimize edici |
 | self-consistency | öz-tutarlılık | Birden çok bağımsız çözüm üretip cevaplar arasında uzlaşma arama |
