@@ -209,3 +209,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.03900,2026-12-04,DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models,cs.LG;cs.AI,63,ozetler/2026/12/2026-12-04.md
 2612.01413,2026-12-04,3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities,cs.AI,55,ozetler/2026/12/2026-12-04.md
 2611.36706,2026-12-04,MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution,cs.AI;cs.LG,34,ozetler/2026/12/2026-12-04.md
+2611.41659,2026-12-07,Time to Ground: Can GUI Grounding Match Human Efficiency?,cs.AI,275,ozetler/2026/12/2026-12-07.md
+2612.05086,2026-12-07,Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky,cs.LG,103,ozetler/2026/12/2026-12-07.md
+2612.06137,2026-12-07,"Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",cs.AI,40,ozetler/2026/12/2026-12-07.md
+2612.02821,2026-12-07,DR Tulu 2: Scaling Simulated Environments for Deep Research Agents,cs.LG,31,ozetler/2026/12/2026-12-07.md

@@ -66,6 +66,7 @@
 | encoder / decoder | kodlayıcı / kod çözücü | |
 | evaluation | değerlendirme | |
 | fact-checking | doğruluk denetimi | Bir ifadenin kaynağa göre doğru olup olmadığını kontrol etme |
+| false positive | yanlış alarm | Zararsız bir durumun yanlışlıkla riskli sayılması |
 | feed-forward network | ileri beslemeli ağ | Girdiyi katmanlardan tek yönde geçiren sinir ağı bölümü |
 | few-step generator | az adımlı üreteç | Birkaç adımda çıktı üreten difüzyon tabanlı model |
 | fine-tuning | ince ayar | |
@@ -113,6 +114,7 @@
 | memory traffic | bellek trafiği | Hesaplama sırasında bellekten okunan ve belleğe yazılan veri miktarı |
 | meta-skill | üst beceri | Ajanın başka becerileri bulup yüklemesini sağlayan beceri |
 | metacognition | üstbiliş | Sistemin kendi bilgisini ve sürecini izleyip düzenlemesi |
+| mixture of experts | uzmanlar karışımı | Girdiye göre yalnızca bazı uzman alt ağların çalıştığı yapı |
 | mixture of experts (MoE) | uzmanlar karışımı | |
 | model merging | model birleştirme | Ayrı modellerin parametrelerini doğrudan birleştirerek tek model elde etme |
 | model predictive control (MPC) | model öngörülü denetim | Gelecek durumları tahmin edip eylem dizisini planlayan denetim yöntemi |
@@ -178,6 +180,7 @@
 | self-evolution | öz-evrim | Modelin kendi ürettiği veriyle tur tur gelişmesi |
 | self-rewriting | öz-yeniden yazma | Modelin kendi ağırlıklarını kendi akıl yürütmesiyle düzenlemesi |
 | self-training | öz-eğitim | Modelin kendi ürettiği veriyle eğitilmesi |
+| sim-to-real gap | simülasyondan gerçeğe fark | Simülasyonda eğitilen modelin gerçekte daha kötü çalışması |
 | simulated annealing | benzetimli tavlama | Sıcaklık düşürerek eniyileme çözümü arayan olasılıksal yöntem |
 | skill search | beceri araması | Ajanın görev sırasında beceri deposundan uygun beceriyi bulması |
 | soft prompt | yumuşak istem | Modele girdi olarak verilen, öğrenilebilir sürekli vektör dizisi |
