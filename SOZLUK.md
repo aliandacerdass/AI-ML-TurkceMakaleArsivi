@@ -37,6 +37,7 @@
 | attention | dikkat (mekanizması) | |
 | automatic speech recognition (ASR) | otomatik konuşma tanıma | Konuşmayı metne çeviren sistem |
 | autoregressive model | özbağlanımlı model | Token'ları sırayla, öncekilere bakarak üreten model |
+| backdoor | gizli kapı | Modelde belirli bir tetikleyiciyle devreye giren gizli davranış |
 | benchmark | kıyaslama testi | İlk geçişte; sonra "benchmark" da kullanılabilir |
 | brain encoding | beyin kodlama | Uyarana verilen sinirsel tepkiyi tahmin etme |
 | causal intervention | nedensel müdahale | Bir iç bileşeni değiştirip çıktıya etkisini ölçme |
@@ -74,6 +75,7 @@
 | forward pass | ileri geçiş | Girdinin modelden bir kez geçirilip çıktı hesaplanması |
 | forward-deployed engineer (FDE) | sahada konuşlu mühendis | Müşteri ortamında çözüm kurup teslim eden mühendis |
 | foundation model | temel model | |
+| frontier model | öncü model | Mevcut en yetkin modeller |
 | frozen model | dondurulmuş model | Ağırlıkları değiştirilmeyen model |
 | gating | kapılama | Bir sinyali koşula göre geçirme ya da bastırma |
 | generalization | genelleme | |
@@ -182,8 +184,10 @@
 | self-training | öz-eğitim | Modelin kendi ürettiği veriyle eğitilmesi |
 | sim-to-real gap | simülasyondan gerçeğe fark | Simülasyonda eğitilen modelin gerçekte daha kötü çalışması |
 | simulated annealing | benzetimli tavlama | Sıcaklık düşürerek eniyileme çözümü arayan olasılıksal yöntem |
+| simulation | simülasyon | Gerçek bir sürecin bilgisayarda benzetilmesi |
 | skill search | beceri araması | Ajanın görev sırasında beceri deposundan uygun beceriyi bulması |
 | soft prompt | yumuşak istem | Modele girdi olarak verilen, öğrenilebilir sürekli vektör dizisi |
+| sparse attention | seyrek dikkat | Her sorgunun yalnızca seçili token'lara baktığı dikkat türü |
 | sparse autoencoder (SAE) | seyrek otokodlayıcı | Aktivasyonları az sayıda yorumlanabilir özelliğe ayıran model |
 | spatial reasoning | uzamsal akıl yürütme | Nesnelerin konumu, ilişkisi ve hareketi hakkında akıl yürütme |
 | speculative decoding | spekülatif kodlama | Taslak belirteçleri önceden üretip doğrulayarak çıkarımı hızlandırma |

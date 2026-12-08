@@ -213,3 +213,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.05086,2026-12-07,Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky,cs.LG,103,ozetler/2026/12/2026-12-07.md
 2612.06137,2026-12-07,"Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",cs.AI,40,ozetler/2026/12/2026-12-07.md
 2612.02821,2026-12-07,DR Tulu 2: Scaling Simulated Environments for Deep Research Agents,cs.LG,31,ozetler/2026/12/2026-12-07.md
+2612.04464,2026-12-08,ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments,cs.AI,76,ozetler/2026/12/2026-12-08.md
+2612.07395,2026-12-08,MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale,cs.LG;cs.AI,50,ozetler/2026/12/2026-12-08.md
+2611.35062,2026-12-08,Toward Social World Models: Emergent Stories and Playable Cinematic Worlds,cs.AI,31,ozetler/2026/12/2026-12-08.md
+2612.06851,2026-12-08,Asynchronous Agentic Poisoning,cs.LG,14,ozetler/2026/12/2026-12-08.md

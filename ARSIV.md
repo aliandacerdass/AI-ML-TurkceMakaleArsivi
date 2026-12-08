@@ -4,6 +4,7 @@
 
 ## Aralık 2026
 
+- [8 Aralık 2026](ozetler/2026/12/2026-12-08.md) · Günlük · 4 makale
 - [7 Aralık 2026](ozetler/2026/12/2026-12-07.md) · Günlük · 4 makale
 - [6 Aralık 2026](ozetler/2026/12/2026-12-06.md) · Derin okuma · Derin Okuma: Freehand: The Bitter Lesson Comes to Agent Harnesses
 - [5 Aralık 2026](ozetler/2026/12/2026-12-05.md) · Haftalık özet · Haftanın Özeti
