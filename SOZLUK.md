@@ -66,6 +66,7 @@
 | emergent misalignment (EM) | beliren hizasızlık | Dar bir görevde yapılan ince ayarın göreve yabancı alanlarda da zararlı davranış doğurması |
 | encoder / decoder | kodlayıcı / kod çözücü | |
 | evaluation | değerlendirme | |
+| exploit | istismar | Bir güvenlik açığından yararlanarak amaç dışı eylem yapma |
 | fact-checking | doğruluk denetimi | Bir ifadenin kaynağa göre doğru olup olmadığını kontrol etme |
 | false positive | yanlış alarm | Zararsız bir durumun yanlışlıkla riskli sayılması |
 | feed-forward network | ileri beslemeli ağ | Girdiyi katmanlardan tek yönde geçiren sinir ağı bölümü |
@@ -216,6 +217,7 @@
 | transformer | transformer | Çevrilmez |
 | trust region | güven bölgesi | Güncellemenin eski çözümden fazla uzaklaşmasını sınırlama |
 | uncertainty | belirsizlik | Modelin cevabından ne kadar emin olduğu |
+| unified multimodal model (UMM) | birleşik çok kipli model | Birden çok kipi (ör. metin ve görüntü) tek model içinde üreten ve anlayan model |
 | unsupervised learning | denetimsiz öğrenme | |
 | value function | değer fonksiyonu | Bir durumdan beklenen toplam ödülü tahmin eden fonksiyon |
 | verifiable reward | doğrulanabilir ödül | Doğruluğu programla kontrol edilebilen ödül |
@@ -223,6 +225,8 @@
 | video generation model | video üretim modeli | Metin veya görüntü gibi girdilerden video üreten model |
 | vision-language model (VLM) | görü-dil modeli | |
 | vision-language-action model (VLA) | görü-dil-eylem modeli | Görüntü ve talimattan robot eylemi üreten model |
+| visual question answering (VQA) | görsel soru yanıtlama | Görüntü hakkındaki soruyu yanıtlama görevi |
+| vulnerability | güvenlik açığı | Yazılımda kötüye kullanılabilen zayıflık |
 | weight sharing | ağırlık paylaşımı | Birden fazla bağlantının aynı ağırlık değerini kullanması |
 | weight-space programming | ağırlık uzayı programlama | Ağırlıkların gradyan eğitimi olmadan elle ya da bir model tarafından yazılması |
 | world model | dünya modeli | Ortamın nasıl değişeceğini tahmin eden model |

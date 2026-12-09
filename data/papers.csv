@@ -217,3 +217,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.07395,2026-12-08,MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale,cs.LG;cs.AI,50,ozetler/2026/12/2026-12-08.md
 2611.35062,2026-12-08,Toward Social World Models: Emergent Stories and Playable Cinematic Worlds,cs.AI,31,ozetler/2026/12/2026-12-08.md
 2612.06851,2026-12-08,Asynchronous Agentic Poisoning,cs.LG,14,ozetler/2026/12/2026-12-08.md
+2612.05701,2026-12-09,Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots,cs.RO;cs.AI,152,ozetler/2026/12/2026-12-09.md
+2612.11533,2026-12-09,LoopMax: Aggressive Speculative Decoding for Looped Transformers,cs.AI,63,ozetler/2026/12/2026-12-09.md
+2612.08340,2026-12-09,VerticalExploit: Will Agents Exploit to Finish the Job?,cs.CR;cs.AI;cs.CL,40,ozetler/2026/12/2026-12-09.md
+2612.06732,2026-12-09,Unified Continuous Diffusion for Multimodal Modeling,cs.AI;cs.LG,33,ozetler/2026/12/2026-12-09.md
