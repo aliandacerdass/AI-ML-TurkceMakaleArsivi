@@ -221,3 +221,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.11533,2026-12-09,LoopMax: Aggressive Speculative Decoding for Looped Transformers,cs.AI,63,ozetler/2026/12/2026-12-09.md
 2612.08340,2026-12-09,VerticalExploit: Will Agents Exploit to Finish the Job?,cs.CR;cs.AI;cs.CL,40,ozetler/2026/12/2026-12-09.md
 2612.06732,2026-12-09,Unified Continuous Diffusion for Multimodal Modeling,cs.AI;cs.LG,33,ozetler/2026/12/2026-12-09.md
+2612.09310,2026-12-10,ECOS: Exploration-Calibrated On-Policy Self-Distillation,cs.LG;cs.AI,85,ozetler/2026/12/2026-12-10.md
+2612.09708,2026-12-10,ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training,cs.AI;cs.CL,74,ozetler/2026/12/2026-12-10.md
+2612.11567,2026-12-10,Armil: Verifiable Recursive Self-Improvement of AI Infrastructure,cs.AI;cs.DC;cs.LG,74,ozetler/2026/12/2026-12-10.md
+2612.00568,2026-12-10,Quantization Everywhere with Rotated Fourier Surrogate,cs.LG;cs.AI,36,ozetler/2026/12/2026-12-10.md

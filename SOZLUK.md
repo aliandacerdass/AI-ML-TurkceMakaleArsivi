@@ -21,6 +21,7 @@
 | downscaling | çözünürlük artırma | Kaba ölçekli veriden yüksek çözünürlüklü alan türetme (hava modellemede) |
 | embodiment | beden | Robotun ya da insanın fiziksel gövde türü |
 | ensemble | topluluk | Birden çok modelin yanıtlarının birlikte kullanılması |
+| entropy | entropi | Bir olasılık dağılımının belirsizlik (çeşitlilik) düzeyi |
 | exposure bias | eğitim-çıkarım farkı | Eğitimde gerçek veriyi, çıkarımda kendi tahminlerini görmekten doğan uyumsuzluk |
 | failure attribution | hata atfı | Bir hatanın hangi bileşenden kaynaklandığını belirleme |
 | flow matching | akış eşleştirme | Gürültüden veriye giden bir akış alanını öğrenen üretici yöntem |
@@ -198,6 +199,7 @@
 | state of the art (SOTA) | en ileri düzey | |
 | steering | yönlendirme | İç aktivasyonlara müdahale ederek model davranışını değiştirme |
 | steering vector | yönlendirme vektörü | Bloğun çıktısına eklenen sabit vektör |
+| straight-through estimator (STE) | düz geçiş tahmincisi | Nicemleme işleminin türevini birim eşleme sayarak gradyan hesaplayan yöntem |
 | stress test | stres testi | Modeli aşırı ayarlarla (ör. çok yüksek öğrenme hızı) sınama |
 | sub-agent | alt ajan | Ana ajanın yönettiği uzman ajan |
 | sublayer | alt katman | Transformer bloğundaki dikkat ya da ileri beslemeli ağ bölümü |
@@ -231,3 +233,4 @@
 | weight-space programming | ağırlık uzayı programlama | Ağırlıkların gradyan eğitimi olmadan elle ya da bir model tarafından yazılması |
 | world model | dünya modeli | Ortamın nasıl değişeceğini tahmin eden model |
 | zero-shot | sıfır örnekli | Göreve özel örnek görmeden değerlendirme |
+
