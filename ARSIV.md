@@ -4,6 +4,7 @@
 
 ## Aralık 2026
 
+- [11 Aralık 2026](ozetler/2026/12/2026-12-11.md) · Günlük · 4 makale
 - [10 Aralık 2026](ozetler/2026/12/2026-12-10.md) · Günlük · 4 makale
 - [9 Aralık 2026](ozetler/2026/12/2026-12-09.md) · Günlük · 4 makale
 - [8 Aralık 2026](ozetler/2026/12/2026-12-08.md) · Günlük · 4 makale

@@ -225,3 +225,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.09708,2026-12-10,ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training,cs.AI;cs.CL,74,ozetler/2026/12/2026-12-10.md
 2612.11567,2026-12-10,Armil: Verifiable Recursive Self-Improvement of AI Infrastructure,cs.AI;cs.DC;cs.LG,74,ozetler/2026/12/2026-12-10.md
 2612.00568,2026-12-10,Quantization Everywhere with Rotated Fourier Surrogate,cs.LG;cs.AI,36,ozetler/2026/12/2026-12-10.md
+2612.13082,2026-12-11,OpticsLab: Can LLM Agents Run Laboratory Experiments?,cs.AI,45,ozetler/2026/12/2026-12-11.md
+2612.11116,2026-12-11,ClickWise: From Target Presence to Actionability in GUI Grounding,cs.AI,31,ozetler/2026/12/2026-12-11.md
+2612.00978,2026-12-11,Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents,cs.AI,28,ozetler/2026/12/2026-12-11.md
+2612.13678,2026-12-11,Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation,cs.AI,21,ozetler/2026/12/2026-12-11.md
