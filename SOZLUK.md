@@ -108,6 +108,7 @@
 | linear attention | doğrusal dikkat | Sabit boyutlu yinelemeli durum kullanan dikkat türü |
 | linear probe | doğrusal sonda | İç temsillerden bilgi okumaya çalışan basit doğrusal sınıflandırıcı |
 | LLM judge | LLM hakem | Çıktıları değerlendirmek için kullanılan dil modeli |
+| local zooming | yerel yakınlaştırma | Ekranın bir bölgesine yakınlaşıp kırparak yeniden bakma |
 | long-horizon | uzun soluklu | Çok sayıda adım gerektiren görevler için |
 | looped model | döngülü model | Aynı katmanları döngü içinde tekrar çalıştıran model |
 | loss function | kayıp fonksiyonu | |
@@ -211,6 +212,7 @@
 | sycophancy | dalkavukluk | Modelin doğruluk yerine kullanıcıya hoş görüneni söylemesi |
 | test-time training (TTT) | test zamanı eğitimi | Çıkarım sırasında model ağırlıklarının güncellenmesi |
 | text-to-image generation | metinden görüntü üretimi | Metin açıklamasından görüntü oluşturma |
+| thinking mode | düşünme kipi | Modelin yanıtlamadan önce uzun akıl yürütme ürettiği çalışma biçimi |
 | throughput | işlem hacmi | Birim sürede işlenen istek ya da token sayısı |
 | token | token (simge) | |
 | tokenizer | token ayrıştırıcı (*tokenizer*) | Metni token'lara bölen bileşen |
@@ -228,6 +230,7 @@
 | vision-language model (VLM) | görü-dil modeli | |
 | vision-language-action model (VLA) | görü-dil-eylem modeli | Görüntü ve talimattan robot eylemi üreten model |
 | visual question answering (VQA) | görsel soru yanıtlama | Görüntü hakkındaki soruyu yanıtlama görevi |
+| visual token budget | görsel token bütçesi | Görüntünün temsil edilmesinde kullanılan en çok token sayısı |
 | vulnerability | güvenlik açığı | Yazılımda kötüye kullanılabilen zayıflık |
 | weight sharing | ağırlık paylaşımı | Birden fazla bağlantının aynı ağırlık değerini kullanması |
 | weight-space programming | ağırlık uzayı programlama | Ağırlıkların gradyan eğitimi olmadan elle ya da bir model tarafından yazılması |
