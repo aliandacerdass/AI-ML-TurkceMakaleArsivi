@@ -8,8 +8,10 @@
 | calibration | kalibrasyon | Bir eşik ya da ölçeği örnek veriyle ayarlama |
 | causal | nedensel | |
 | classifier-free guidance (CFG) | sınıflandırıcısız yönlendirme | Difüzyon modellerinde koşula uyumu artıran örnekleme tekniği |
+| code generation | kod üretme | Modelin çıktıyı çalıştırılabilir kod olarak üretmesi |
 | code localizer | kod konumlandırıcı | Hatanın bulunduğu dosya ve kod parçalarını bulan model |
 | codebook | kod defteri | Vektör nicemlemede kullanılan temsilci vektörler kümesi |
+| coding agent | kodlama ajanı | Kod yazıp çalıştırarak yazılım görevlerini yürüten ajan |
 | continued pre-training (CPT) | devam eden ön eğitim | Önceden eğitilmiş modelin yeni veriyle ön eğitime devam ettirilmesi |
 | curriculum learning | müfredat öğrenmesi | Örnekleri kolaydan zora ya da kaynağın düzenine göre sıralayarak eğitme |
 | denoising | gürültü giderme | Difüzyon ve akış modellerinde örneği adım adım temizleme |
@@ -232,8 +234,10 @@
 | visual question answering (VQA) | görsel soru yanıtlama | Görüntü hakkındaki soruyu yanıtlama görevi |
 | visual token budget | görsel token bütçesi | Görüntünün temsil edilmesinde kullanılan en çok token sayısı |
 | vulnerability | güvenlik açığı | Yazılımda kötüye kullanılabilen zayıflık |
+| waveform | dalga biçimi | Sesin zamana göre genlik değişimi |
 | weight sharing | ağırlık paylaşımı | Birden fazla bağlantının aynı ağırlık değerini kullanması |
 | weight-space programming | ağırlık uzayı programlama | Ağırlıkların gradyan eğitimi olmadan elle ya da bir model tarafından yazılması |
 | world model | dünya modeli | Ortamın nasıl değişeceğini tahmin eden model |
 | zero-shot | sıfır örnekli | Göreve özel örnek görmeden değerlendirme |
+
 
