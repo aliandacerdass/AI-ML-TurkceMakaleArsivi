@@ -33,6 +33,7 @@
 | İngilizce | Türkçe | Not |
 |---|---|---|
 | ablation study | ablasyon çalışması | Bileşenleri tek tek çıkararak etkilerini ölçme |
+| action chunking | eylem öbekleme | Politikanın tek adımda birden fazla ardışık eylem tahmin etmesi |
 | advantage | avantaj | Pekiştirmeli öğrenmede bir eylemin beklenenden ne kadar iyi olduğu |
 | agent | ajan | |
 | alignment | hizalama | Modelin insan niyet/değerleriyle uyumu |
@@ -106,6 +107,7 @@
 | latency | gecikme | |
 | latent action | örtük eylem | Videodan çıkarılan, gövdeden bağımsız kompakt eylem temsili |
 | latent action model (LAM) | örtük eylem modeli | Videodan örtük eylemleri çıkaran model |
+| latent communication | örtük iletişim | Ajanların metin yerine gizli durum ya da KV önbellek alışverişi yapması |
 | latent token | örtük token | Kelimeye dönüşmeyen sürekli ara temsil |
 | linear attention | doğrusal dikkat | Sabit boyutlu yinelemeli durum kullanan dikkat türü |
 | linear probe | doğrusal sonda | İç temsillerden bilgi okumaya çalışan basit doğrusal sınıflandırıcı |
@@ -161,6 +163,7 @@
 | pruning | budama | Modelden önemsiz parametreleri çıkarma |
 | quantization | nicemleme | |
 | QUBO | ikili değişkenli ikinci dereceden kısıtsız eniyileme (QUBO) | Ising modeline denk ayrık eniyileme problemi biçimi |
+| random features | rastgele öznitelikler | Çekirdek fonksiyonunu rastgele haritaların iç çarpımıyla yaklaşıklama |
 | reasoning | akıl yürütme | |
 | recurrent state | yinelemeli durum | Adımdan adıma taşınan sabit boyutlu bellek |
 | recursive self-improvement (RSI) | özyinelemeli öz-iyileştirme | Sistemin kendini iyileştirme sürecini de iyileştirmesi |
@@ -222,6 +225,7 @@
 | trajectory | iz | Ajanın bir görevdeki adım dizisi |
 | transformer | transformer | Çevrilmez |
 | trust region | güven bölgesi | Güncellemenin eski çözümden fazla uzaklaşmasını sınırlama |
+| unbiased | yanlılığı olmayan | Beklenen değeri hedef değerle aynı olan tahmin |
 | uncertainty | belirsizlik | Modelin cevabından ne kadar emin olduğu |
 | unified multimodal model (UMM) | birleşik çok kipli model | Birden çok kipi (ör. metin ve görüntü) tek model içinde üreten ve anlayan model |
 | unsupervised learning | denetimsiz öğrenme | |

@@ -233,3 +233,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.15230,2026-12-14,Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement,cs.AI,37,ozetler/2026/12/2026-12-14.md
 2612.16984,2026-12-14,Can Coding Agents Build Search Engines?,cs.AI,33,ozetler/2026/12/2026-12-14.md
 2611.38678,2026-12-14,Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation,cs.AI;cs.LG,32,ozetler/2026/12/2026-12-14.md
+2612.17541,2026-12-15,Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners,cs.RO;cs.AI,41,ozetler/2026/12/2026-12-15.md
+2612.18769,2026-12-15,"RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",cs.AI;cs.CL,16,ozetler/2026/12/2026-12-15.md
+2612.03355,2026-12-15,LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems,cs.LG,9,ozetler/2026/12/2026-12-15.md
+2612.18631,2026-12-15,Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps,cs.LG;cs.AI,7,ozetler/2026/12/2026-12-15.md

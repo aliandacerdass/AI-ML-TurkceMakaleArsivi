@@ -4,6 +4,7 @@
 
 ## Aralık 2026
 
+- [15 Aralık 2026](ozetler/2026/12/2026-12-15.md) · Günlük · 4 makale
 - [14 Aralık 2026](ozetler/2026/12/2026-12-14.md) · Günlük · 4 makale
 - [13 Aralık 2026](ozetler/2026/12/2026-12-13.md) · Derin okuma · Derin Okuma: Time to Ground: Can GUI Grounding Match Human Efficiency?
 - [12 Aralık 2026](ozetler/2026/12/2026-12-12.md) · Haftalık özet · Haftanın Özeti
