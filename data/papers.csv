@@ -237,3 +237,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.18769,2026-12-15,"RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",cs.AI;cs.CL,16,ozetler/2026/12/2026-12-15.md
 2612.03355,2026-12-15,LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems,cs.LG,9,ozetler/2026/12/2026-12-15.md
 2612.18631,2026-12-15,Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps,cs.LG;cs.AI,7,ozetler/2026/12/2026-12-15.md
+2612.18501,2026-12-16,OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics,cs.AI,135,ozetler/2026/12/2026-12-16.md
+2612.21487,2026-12-16,Thanks for Failing: Better Test-Time Search from Wrong Attempts,cs.LG;cs.AI,46,ozetler/2026/12/2026-12-16.md
+2612.18082,2026-12-16,CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications,cs.AI,37,ozetler/2026/12/2026-12-16.md
+2612.16507,2026-12-16,"Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",cs.AI,23,ozetler/2026/12/2026-12-16.md

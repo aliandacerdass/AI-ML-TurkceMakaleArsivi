@@ -35,6 +35,7 @@
 | ablation study | ablasyon çalışması | Bileşenleri tek tek çıkararak etkilerini ölçme |
 | action chunking | eylem öbekleme | Politikanın tek adımda birden fazla ardışık eylem tahmin etmesi |
 | advantage | avantaj | Pekiştirmeli öğrenmede bir eylemin beklenenden ne kadar iyi olduğu |
+| adversarial attack | çekişmeli saldırı | Girdiye küçük bozuntular ekleyerek modeli yanıltma |
 | agent | ajan | |
 | alignment | hizalama | Modelin insan niyet/değerleriyle uyumu |
 | associative memory | çağrışımlı bellek | Anahtar-değer ilişkisiyle bilgiyi tabloda saklayıp geri çağıran yapı |
@@ -46,12 +47,14 @@
 | brain encoding | beyin kodlama | Uyarana verilen sinirsel tepkiyi tahmin etme |
 | causal intervention | nedensel müdahale | Bir iç bileşeni değiştirip çıktıya etkisini ölçme |
 | chain-of-thought | düşünce zinciri | |
+| checkpoint | kontrol noktası | Eğitilmiş modelin kaydedilmiş ağırlıkları |
 | closed-loop | kapalı çevrim | Eylem sonucunun sonraki kararı etkilediği işleyiş |
 | computer-use agent | bilgisayar kullanan ajan | Ekranı okuyup klavye ve fare eylemleriyle çalışan ajan |
 | confidentiality | gizlilik | Hassas bilginin yetkisiz kişilere açılmaması |
 | context compaction | bağlam sıkıştırma | Uzun geçmişin bağlam penceresine sığması için özetlenmesi |
 | context window | bağlam penceresi | |
 | continual learning | sürekli öğrenme | Yeni görevleri sırayla öğrenirken eskileri korumaya çalışma |
+| contrastive decoding | karşıt kod çözme | İki üretim dağılımının farkını kullanarak belirteç seçme |
 | contrastive learning | karşıtsal öğrenme | Benzer örnekleri yaklaştırıp farklıları uzaklaştıran eğitim |
 | control experiment | kontrol deneyi | Yalnızca incelenen etkiyi dışarıda bırakıp kıyaslama için yapılan eşleştirilmiş deney |
 | counterfactual | karşıolgusal | "Şöyle olsaydı ne olurdu" türü akıl yürütme |
@@ -113,6 +116,7 @@
 | linear probe | doğrusal sonda | İç temsillerden bilgi okumaya çalışan basit doğrusal sınıflandırıcı |
 | LLM judge | LLM hakem | Çıktıları değerlendirmek için kullanılan dil modeli |
 | local zooming | yerel yakınlaştırma | Ekranın bir bölgesine yakınlaşıp kırparak yeniden bakma |
+| logit | logit | Softmax öncesi ham skor |
 | long-horizon | uzun soluklu | Çok sayıda adım gerektiren görevler için |
 | looped model | döngülü model | Aynı katmanları döngü içinde tekrar çalıştıran model |
 | loss function | kayıp fonksiyonu | |
@@ -170,6 +174,7 @@
 | regression | gerileme | Belleğin başarılı görevleri başarısızlığa çevirme oranı |
 | regret | pişmanlık | Seçilen eylemin en iyi seçeneğe göre kaybı |
 | reinforcement learning (RL) | pekiştirmeli öğrenme | |
+| rejection sampling | ret örneklemesi | Üretilen örneklerden ölçüte uyanları tutma |
 | representation | temsil | Verinin modelin içinde sayısal olarak kodlanmış hâli |
 | reproducibility | yeniden üretilebilirlik | Bir deneyin aynı yöntemle yeniden yapılıp sonucun elde edilebilmesi |
 | reranking | yeniden sıralama | Getirilen adayları daha ayrıntılı bir ölçütle yeniden dizme |
@@ -215,6 +220,7 @@
 | surface normal map | yüzey normal haritası | Her pikselde yüzeyin baktığı yönü gösteren görüntü |
 | survey | derleme çalışması | Bir alandaki çalışmaları toplayıp sınıflayan makale |
 | sycophancy | dalkavukluk | Modelin doğruluk yerine kullanıcıya hoş görüneni söylemesi |
+| test-time scaling | test zamanı ölçekleme | Çıkarımda daha çok hesaplama harcayarak doğruluğu artırma |
 | test-time training (TTT) | test zamanı eğitimi | Çıkarım sırasında model ağırlıklarının güncellenmesi |
 | text-to-image generation | metinden görüntü üretimi | Metin açıklamasından görüntü oluşturma |
 | thinking mode | düşünme kipi | Modelin yanıtlamadan önce uzun akıl yürütme ürettiği çalışma biçimi |
@@ -241,6 +247,7 @@
 | waveform | dalga biçimi | Sesin zamana göre genlik değişimi |
 | weight sharing | ağırlık paylaşımı | Birden fazla bağlantının aynı ağırlık değerini kullanması |
 | weight-space programming | ağırlık uzayı programlama | Ağırlıkların gradyan eğitimi olmadan elle ya da bir model tarafından yazılması |
+| white-box attack | beyaz kutu saldırı | Saldırganın model iç yapısına eriştiği saldırı |
 | world model | dünya modeli | Ortamın nasıl değişeceğini tahmin eden model |
 | zero-shot | sıfır örnekli | Göreve özel örnek görmeden değerlendirme |
 
