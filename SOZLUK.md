@@ -190,6 +190,7 @@
 | sandbox | kum havuzu | Ajanın eylemlerini sınırlayan yalıtılmış çalışma ortamı |
 | scaling law | ölçekleme yasası | |
 | second-order optimizer | ikinci mertebe optimize edici | Eğrilik bilgisini de kullanan optimize edici |
+| segmentation | bölütleme | Görüntüdeki her pikseli bir sınıfa ya da bölgeye atama |
 | self-consistency | öz-tutarlılık | Birden çok bağımsız çözüm üretip cevaplar arasında uzlaşma arama |
 | self-distillation | öz-damıtma | Aynı modelin hem öğretmen hem öğrenci rolü |
 | self-evolution | öz-evrim | Modelin kendi ürettiği veriyle tur tur gelişmesi |
