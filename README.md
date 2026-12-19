@@ -5,13 +5,13 @@ arXiv'in **cs.LG** (makine öğrenmesi) ve **cs.AI** (yapay zekâ) kategorilerin
 ## Son 7 gün
 
 <!-- SON7 -->
+- [19 Aralık 2026](ozetler/2026/12/2026-12-19.md) · Haftalık özet · Haftanın Özeti
 - [17 Aralık 2026](ozetler/2026/12/2026-12-17.md) · Günlük · 4 makale
 - [16 Aralık 2026](ozetler/2026/12/2026-12-16.md) · Günlük · 4 makale
 - [15 Aralık 2026](ozetler/2026/12/2026-12-15.md) · Günlük · 4 makale
 - [14 Aralık 2026](ozetler/2026/12/2026-12-14.md) · Günlük · 4 makale
 - [13 Aralık 2026](ozetler/2026/12/2026-12-13.md) · Derin okuma · Derin Okuma: Time to Ground: Can GUI Grounding Match Human Efficiency?
 - [12 Aralık 2026](ozetler/2026/12/2026-12-12.md) · Haftalık özet · Haftanın Özeti
-- [11 Aralık 2026](ozetler/2026/12/2026-12-11.md) · Günlük · 4 makale
 
 Son başarılı çalışma: **17 Aralık 2026** · Tüm günler: [ARSIV.md](ARSIV.md)
 <!-- /SON7 -->
