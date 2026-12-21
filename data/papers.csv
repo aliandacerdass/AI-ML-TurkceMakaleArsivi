@@ -245,3 +245,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.22951,2026-12-17,Just-in-Time Worlds: An Agentic World Model That Grows Where You Go,cs.CV;cs.AI,68,ozetler/2026/12/2026-12-17.md
 2612.24800,2026-12-17,Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation,cs.AI,36,ozetler/2026/12/2026-12-17.md
 2612.20844,2026-12-17,Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling,cs.LG;cs.AI,12,ozetler/2026/12/2026-12-17.md
+2612.28817,2026-12-21,ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments,cs.AI,89,ozetler/2026/12/2026-12-21.md
+2612.29160,2026-12-21,ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices,cs.AI,69,ozetler/2026/12/2026-12-21.md
+2612.25628,2026-12-21,FEAL: The First Exam for Agentic Laboratories,cs.AI,53,ozetler/2026/12/2026-12-21.md
+2612.29037,2026-12-21,DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising,cs.LG,20,ozetler/2026/12/2026-12-21.md

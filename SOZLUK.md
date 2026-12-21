@@ -5,6 +5,7 @@
 | adversarial training | çekişmeli eğitim | Üreteç ile ayırt edici bileşenin birbirine karşı eğitilmesi |
 | baseline | temel yöntem | Karşılaştırma için kullanılan referans yöntem |
 | Bayesian experimental design | Bayesçi deney tasarımı | Beklenen bilgi kazancını en çoklayan deneyi seçme |
+| cache | önbellek | Sık kullanılan veriyi hızlı erişim için tutan bellek |
 | calibration | kalibrasyon | Bir eşik ya da ölçeği örnek veriyle ayarlama |
 | causal | nedensel | |
 | classifier-free guidance (CFG) | sınıflandırıcısız yönlendirme | Difüzyon modellerinde koşula uyumu artıran örnekleme tekniği |
@@ -24,6 +25,7 @@
 | embodiment | beden | Robotun ya da insanın fiziksel gövde türü |
 | ensemble | topluluk | Birden çok modelin yanıtlarının birlikte kullanılması |
 | entropy | entropi | Bir olasılık dağılımının belirsizlik (çeşitlilik) düzeyi |
+| evidence | kanıt | Bir sonucu destekleyen ölçüm ya da veri |
 | exposure bias | eğitim-çıkarım farkı | Eğitimde gerçek veriyi, çıkarımda kendi tahminlerini görmekten doğan uyumsuzluk |
 | failure attribution | hata atfı | Bir hatanın hangi bileşenden kaynaklandığını belirleme |
 | flow matching | akış eşleştirme | Gürültüden veriye giden bir akış alanını öğrenen üretici yöntem |
@@ -124,6 +126,7 @@
 | majority voting | çoğunluk oylaması | Bağımsız çözümlerden en sık çıkan cevabı seçme |
 | manipulation | nesne kavrama-taşıma | Robotikte |
 | memory | bellek | Ajanın oturumlar arası sakladığı bilgi |
+| memory hierarchy | bellek hiyerarşisi | Hızı ve kapasitesi farklı bellek katmanlarının bütünü |
 | memory traffic | bellek trafiği | Hesaplama sırasında bellekten okunan ve belleğe yazılan veri miktarı |
 | meta-skill | üst beceri | Ajanın başka becerileri bulup yüklemesini sağlayan beceri |
 | metacognition | üstbiliş | Sistemin kendi bilgisini ve sürecini izleyip düzenlemesi |
@@ -150,6 +153,7 @@
 | permutation invariance | sıra değişmezliği | Girdilerin sırası değişince sonucun değişmemesi |
 | perplexity | şaşkınlık | Dil modelinin tahmin başarısını gösteren ölçü; düşük olması iyi |
 | persona | persona | Kullanıcı profilini temsil eden kurgusal kimlik; çevrilmez |
+| planning | planlama | Hedefe ulaşmak için eylem dizisi kurma |
 | policy | politika | Pekiştirmeli öğrenmede |
 | post-training | eğitim sonrası aşama | İnce ayar, RLHF vb. |
 | post-training quantization | eğitim sonrası nicemleme | Eğitim bittikten sonra uygulanan nicemleme |
@@ -187,6 +191,7 @@
 | rollout | yanıt üretimi | Pekiştirmeli öğrenmede modelin örnek çıktı üretmesi |
 | router | yönlendirici | Girdiyi uygun modüle ya da yapılandırmaya yönlendiren bileşen |
 | rubric | puanlama ölçütü | Değerlendirmede kullanılan koşul listesi |
+| safety | güvenlik | Zarar doğurabilecek davranışlardan kaçınma |
 | sandbox | kum havuzu | Ajanın eylemlerini sınırlayan yalıtılmış çalışma ortamı |
 | scaling law | ölçekleme yasası | |
 | second-order optimizer | ikinci mertebe optimize edici | Eğrilik bilgisini de kullanan optimize edici |
@@ -226,6 +231,7 @@
 | text-to-image generation | metinden görüntü üretimi | Metin açıklamasından görüntü oluşturma |
 | thinking mode | düşünme kipi | Modelin yanıtlamadan önce uzun akıl yürütme ürettiği çalışma biçimi |
 | throughput | işlem hacmi | Birim sürede işlenen istek ya da token sayısı |
+| time-to-first-token | ilk token süresi | İstemden ilk çıktı belirtecine kadar geçen süre |
 | token | token (simge) | |
 | tokenizer | token ayrıştırıcı (*tokenizer*) | Metni token'lara bölen bileşen |
 | training | eğitim | |
