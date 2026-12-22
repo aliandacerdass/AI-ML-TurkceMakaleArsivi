@@ -13,6 +13,7 @@
 | code localizer | kod konumlandırıcı | Hatanın bulunduğu dosya ve kod parçalarını bulan model |
 | codebook | kod defteri | Vektör nicemlemede kullanılan temsilci vektörler kümesi |
 | coding agent | kodlama ajanı | Kod yazıp çalıştırarak yazılım görevlerini yürüten ajan |
+| constrained decoding | kısıtlı kod çözme | Üretimi çıktı biçimi kurallarıyla sınırlayan, eğitim gerektirmeyen çözme yöntemi |
 | continued pre-training (CPT) | devam eden ön eğitim | Önceden eğitilmiş modelin yeni veriyle ön eğitime devam ettirilmesi |
 | curriculum learning | müfredat öğrenmesi | Örnekleri kolaydan zora ya da kaynağın düzenine göre sıralayarak eğitme |
 | denoising | gürültü giderme | Difüzyon ve akış modellerinde örneği adım adım temizleme |
@@ -226,6 +227,7 @@
 | surface normal map | yüzey normal haritası | Her pikselde yüzeyin baktığı yönü gösteren görüntü |
 | survey | derleme çalışması | Bir alandaki çalışmaları toplayıp sınıflayan makale |
 | sycophancy | dalkavukluk | Modelin doğruluk yerine kullanıcıya hoş görüneni söylemesi |
+| terminal agent | terminal ajanı | Komut satırında komut çalıştırarak görev yürüten ajan |
 | test-time scaling | test zamanı ölçekleme | Çıkarımda daha çok hesaplama harcayarak doğruluğu artırma |
 | test-time training (TTT) | test zamanı eğitimi | Çıkarım sırasında model ağırlıklarının güncellenmesi |
 | text-to-image generation | metinden görüntü üretimi | Metin açıklamasından görüntü oluşturma |
