@@ -253,3 +253,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.19990,2026-12-22,Can Video Generation Models Really Learn to Reason?,cs.AI;cs.LG,52,ozetler/2026/12/2026-12-22.md
 2612.28863,2026-12-22,TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents,cs.AI,45,ozetler/2026/12/2026-12-22.md
 2612.25872,2026-12-22,Can Weight-Space Programming Replace GRPO for LLM Post-Training?,cs.AI,10,ozetler/2026/12/2026-12-22.md
+2612.34628,2026-12-23,Self-Managing Agent Teams Achieve Collective Intelligence,cs.AI,181,ozetler/2026/12/2026-12-23.md
+2612.18102,2026-12-23,CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery,cs.AI,166,ozetler/2026/12/2026-12-23.md
+2612.33656,2026-12-23,Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality,cs.AI,76,ozetler/2026/12/2026-12-23.md
+2612.35234,2026-12-23,"Keep Moving, Robot",cs.AI,41,ozetler/2026/12/2026-12-23.md

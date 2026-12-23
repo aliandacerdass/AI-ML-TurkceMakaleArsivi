@@ -3,6 +3,7 @@
 > Bu sözlük özetlerde terimlerin tutarlı çevrilmesi için tutulur. Yeni terim alfabetik sıraya eklenir. Yerleşik Türkçe karşılığı olmayan terimler (ör. *transformer*) İngilizce bırakılır.
 
 | adversarial training | çekişmeli eğitim | Üreteç ile ayırt edici bileşenin birbirine karşı eğitilmesi |
+| asynchronous | eşzamansız | İşlemlerin birbirini beklemeden yürütülmesi |
 | baseline | temel yöntem | Karşılaştırma için kullanılan referans yöntem |
 | Bayesian experimental design | Bayesçi deney tasarımı | Beklenen bilgi kazancını en çoklayan deneyi seçme |
 | cache | önbellek | Sık kullanılan veriyi hızlı erişim için tutan bellek |
@@ -24,6 +25,7 @@
 | doubly stochastic matrix | çift stokastik matris | Her satır ve sütun toplamı 1 olan, negatif olmayan matris |
 | downscaling | çözünürlük artırma | Kaba ölçekli veriden yüksek çözünürlüklü alan türetme (hava modellemede) |
 | embodiment | beden | Robotun ya da insanın fiziksel gövde türü |
+| end-effector | uç işlevci | Robot kolunun nesneyle etkileşen ucu |
 | ensemble | topluluk | Birden çok modelin yanıtlarının birlikte kullanılması |
 | entropy | entropi | Bir olasılık dağılımının belirsizlik (çeşitlilik) düzeyi |
 | evidence | kanıt | Bir sonucu destekleyen ölçüm ya da veri |
@@ -144,6 +146,7 @@
 | optimization | eniyileme | |
 | optimizer | optimize edici | Model ağırlıklarını gradyanla güncelleyen algoritma |
 | orchestration | orkestrasyon | Birden çok ajanın görevlerini düzenleme |
+| orchestrator | orkestratör | Çoklu ajan sisteminde görevleri dağıtıp yöneten merkezî bileşen |
 | out-of-distribution (OOD) | dağılım dışı | Eğitim verisinden belirgin biçimde farklı koşullar |
 | overfitting | aşırı öğrenme | |
 | overthinking | aşırı düşünme | Yeterli bilgi edinildikten sonra da akıl yürütmeye devam etme |
@@ -174,6 +177,7 @@
 | QUBO | ikili değişkenli ikinci dereceden kısıtsız eniyileme (QUBO) | Ising modeline denk ayrık eniyileme problemi biçimi |
 | random features | rastgele öznitelikler | Çekirdek fonksiyonunu rastgele haritaların iç çarpımıyla yaklaşıklama |
 | reasoning | akıl yürütme | |
+| recall | duyarlılık | Gerçek pozitiflerin ne kadarının bulunduğu |
 | recurrent state | yinelemeli durum | Adımdan adıma taşınan sabit boyutlu bellek |
 | recursive self-improvement (RSI) | özyinelemeli öz-iyileştirme | Sistemin kendini iyileştirme sürecini de iyileştirmesi |
 | regression | gerileme | Belleğin başarılı görevleri başarısızlığa çevirme oranı |
@@ -182,6 +186,7 @@
 | rejection sampling | ret örneklemesi | Üretilen örneklerden ölçüte uyanları tutma |
 | representation | temsil | Verinin modelin içinde sayısal olarak kodlanmış hâli |
 | reproducibility | yeniden üretilebilirlik | Bir deneyin aynı yöntemle yeniden yapılıp sonucun elde edilebilmesi |
+| reranker | yeniden sıralayıcı | Getirilen adayları ilgiye göre yeniden sıralayan model |
 | reranking | yeniden sıralama | Getirilen adayları daha ayrıntılı bir ölçütle yeniden dizme |
 | residual connection | artık bağlantı | Katman girdisini çıktısına ekleyen kısa yol |
 | residual stream | artık akış | Katmanlar arasında taşınan ve her alt katmanın katkı eklediği ana temsil yolu |
