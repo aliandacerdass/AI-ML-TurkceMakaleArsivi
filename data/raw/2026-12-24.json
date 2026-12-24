@@ -1,0 +1,630 @@
+{
+  "run_date": "2026-12-24",
+  "hf_dates": [
+    "2026-12-23"
+  ],
+  "sources": [
+    "huggingface"
+  ],
+  "fetched_at": "2026-12-24T06:09:48+03:00",
+  "papers": [
+    {
+      "arxiv_id": "2612.36899",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "authors": [
+        "DreamX Team",
+        "Yong Wang",
+        "Xiangxiang Chu",
+        "Ziyu Ma",
+        "Bin He",
+        "Xuecai Hu",
+        "Renda Li",
+        "Yiming Hu",
+        "Hailang Huang",
+        "Fei Wei",
+        "Guangchao Guo",
+        "Zhihao Chen",
+        "Yongjia Yu",
+        "Tongwen Huang"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines. These results suggest that local-cloud collaboration can help desktop agents balance task performance and inference efficiency.",
+      "url": "https://arxiv.org/abs/2612.36899",
+      "hf_upvotes": 97,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.37744",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "authors": [
+        "Chongjun Tu",
+        "Wei Cheng",
+        "Peng Ye",
+        "Yicheng Rong",
+        "Gang Yu",
+        "Difan Zou",
+        "Tao Chen"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "abstract": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE backbones (Qwen, GLM, and DeepSeek) and nine benchmarks, Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery, exceeds width-sliced supernets by 10 to 36 points after recovery, and surpasses Sandwich KD on six models. For example, at half capacity, Qwen3.5-35B-A3B retains 97.1% of teacher accuracy with 45.9% less BF16 weight memory, and DeepSeek-V4.1-Flash retains 98.4% with 134.5 GiB (28.8%) less memory. Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe.",
+      "url": "https://arxiv.org/abs/2612.37744",
+      "hf_upvotes": 39,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.35410",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "authors": [
+        "Xintian Li",
+        "Zhishuai Zhang",
+        "Lu Jie"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. We introduce BeyondDRC, an open benchmark of 30 SkyWater SKY130A analog circuits anchored by 248 hours of full-custom human-expert reference layouts. BeyondDRC scores verified layouts with Stress-Win%, a strict Pareto win rate built on five representative, deterministic first-order physical stress tests: via redundancy, electromigration, resistive substrate coupling, process gradient, and well proximity effect. Across 270 runs of nine LLM agents, frontier models pass basic verification on 86.7%--100% of circuits, whereas all six non-frontier models fail every large circuit (>60 devices). Under held-out stress evaluation, however, 94.5% of passing agent layouts fall behind human experts on at least one stress test. Omission of via redundancy is near-universal, and even beyond vias, 45.9% still trail on at least one of the other four physical stress tests. Overall, human experts lead the strongest agent by a significant 15.0 percentage points on Stress-Win%. Finally, we evaluate test-time interventions to close this gap. Visual feedback alone fails to reduce stress-test losses, while in-loop stress diagnostics face high solver runtimes and tend toward reactive local patches. By contrast, concise layout guidelines sharply cut these losses at zero stress-solver cost.",
+      "url": "https://arxiv.org/abs/2612.35410",
+      "hf_upvotes": 35,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.37602",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "authors": [
+        "Wangyu Feng",
+        "Ziyu Chen",
+        "Zheyuan Yang",
+        "Caiyu Qu",
+        "Justice Ou",
+        "Arman Cohan",
+        "Yilun Zhao"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it. Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models. An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%. Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have. Test-time scaling shows that more reasoning effort helps every model we test. These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
+      "url": "https://arxiv.org/abs/2612.37602",
+      "hf_upvotes": 29,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.31345",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "authors": [
+        "Rui Li",
+        "Zexin He",
+        "Chengkai Jin",
+        "Zhi Hou",
+        "Xingang Pan"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF$^2$T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effectively to real-world unseen objects and tasks, using previously unseen AgileX Piper single-arm and bimanual setups. Quantitatively, AuroRUA achieves an 80.9% success rate on all four suites of LIBERO-PRO, with better generalization on ManiSkill3 than prior methods. Additionally, AuroRUA executes 5-50$\\times$ faster than prior methods with extensive reasoning.",
+      "url": "https://arxiv.org/abs/2612.31345",
+      "hf_upvotes": 21,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.10888",
+      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+      "authors": [
+        "Yuanhong Zheng",
+        "Boyang Xia",
+        "Rui Wang",
+        "Ruichuan An",
+        "Jungang Li",
+        "Shujie Li",
+        "Yifan Zhang",
+        "Siyi Qian",
+        "Yuanxing Zhang",
+        "Wentao Zhang"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pixel synthesis, making it difficult to coordinate multi-step motion, physical interactions, and 3D structural changes directly in pixel space. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video that conditions a pretrained video generator for photorealistic, source-consistent synthesis. Because video editing is grounded in a source video, full 3D scene reconstruction is redundant and cost-prohibitive, and we instead model only the edit-local structural delta. We therefore design a structured Edit-Local Proxy Compiler via a plan-compile-verify-patch pipeline that cuts proxy cost by over 20x relative to full-scene reconstruction, paired with a video generator adapted for structural rendering. Trained solely on temporal corpus ProxyTemp-5K, ProxyEditor improves open-weight INT8 MiniMax-H3 on OmniEdit-Bench by 27.2% overall, 93.2% on Temporal, and zero-shot by 45.8% on Reasoning and 25.1% on Reference, surpassing commercial editors including MiniMax-H3 (Proprietary), Wan 3.0, and Seedance 2.5. It further generalizes zero-shot, achieving state-of-the-art performance on the physical benchmark PhyCoVE and competitive results against leading closed-source models on CoVEBench. Rather than scaling paired editing data for every task, our results point to a modular paradigm where lightweight edit-local 3D programs handle open-world planning and a video generator learns source-grounded structural rendering once.",
+      "url": "https://arxiv.org/abs/2612.10888",
+      "hf_upvotes": 18,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.31265",
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "authors": [
+        "Haizhou Shi",
+        "Srijan Bansal",
+        "Zeyu Liu",
+        "Shrey Pandit",
+        "Yiran Zhao",
+        "Yang Li",
+        "Jiayu Wang",
+        "Shafiq Joty",
+        "Semih Yavuz"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "abstract": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication, workspace, and integration mechanisms across swarms of up to eight coding agents, two frontier and two open-weight models, five benchmarks, and two harnesses. We find that increased parallel activity does not necessarily translate into cumulative progress. Agents concurrently verify peers' work in fewer than 9% of tasks and produce competing file versions in up to 77%, yet build on the winning version in at most 21% of cases. Swarm gains depend on task headroom beyond a single worker: eight workers improve Qwen3.8-27B by 32% on NL2RepoBench, compared with 19% for GLM-5.3-Flash, suggesting stronger workers leave less for peers. Transferring communication guidance from stronger models improves a weaker swarm's reward by about 27 pp, but offers limited and inconsistent benefits for stronger swarms. Surprisingly, swarm organization often matters more than communication richness: restricting frontier swarms to pull-request communication reduces average scores by less than 3%, whereas sharing a workspace can improve scores by up to 2x. Moreover, explicit ownership and stopping rules reduce token consumption by >33% while preserving performance. Together, these findings suggest that effective swarm scaling requires not merely more agents or richer communication, but organizational mechanisms that turn parallel effort into lasting, cumulative contributions.",
+      "url": "https://arxiv.org/abs/2612.31265",
+      "hf_upvotes": 17,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.16076",
+      "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "authors": [
+        "Yeyao Tao",
+        "Liaoyaqi Wang",
+        "Elias Stengel-Eskin",
+        "Hong Xu"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We propose Video-CER (Video understanding with Counterfactual Evidence Rewards), a reinforcement learning framework that learns grounding from question-answer labels alone. During Group Relative Policy Optimization (GRPO) training, the policy cites temporal segments alongside its answer, and a frozen evidence scorer evaluates them with two counterfactual rewards. The sufficiency reward favors segments that alone support the answer, and the necessity reward favors segments whose removal weakens support for the answer. Across grounded VideoQA, temporal grounding, and general VideoQA benchmarks, Video-CER improves localization without any temporal supervision: over the base model, grounded answer accuracy improves by 7.6 points on NExT-GQA and 7.2 points on ReXTime.",
+      "url": "https://arxiv.org/abs/2612.16076",
+      "hf_upvotes": 16,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.36522",
+      "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+      "authors": [
+        "Linhao Zhong",
+        "Huanyi Zheng",
+        "Liyang Li",
+        "Xuehao Wang",
+        "Duochao Shi",
+        "Haokai Zhang",
+        "Jiuhe Shu",
+        "Xiaoman Li",
+        "Hao Chen",
+        "Jingdong Chen",
+        "Chunhua Shen"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-specialized teachers into one student. However, academic research lags behind industrial practice. Most OPD studies consider only single-teacher settings, and even the few MOPD studies use differing teachers, data mixtures, and protocols. Costly specialist-teacher training and multi-domain rollouts further motivate a shared basis for comparison. To bridge this gap, we benchmark 10 representative methods across six domains and three model sizes, covering standard OPD baselines, single-teacher OPD methods applied to MOPD, and dedicated MOPD methods. Our study spans 14 benchmarks and 450 checkpoint evaluations, totaling 12,915.4 recorded TPU-hours. Our evaluation yields three main findings. First, basic MOPD with standard OPD objectives already approaches the teacher composite reference, leaving limited room to improve final accuracy. Second, similar final scores mask substantial differences in convergence speed, training stability, and multi-teacher compute cost. Third, near-identical single-turn performance contrasts with sharp divergence and severe degradation on multi-turn agentic tasks. We will release all code, specialist teacher models, and evaluation pipelines, and hope this unified platform helps researchers focus more on practical MOPD beyond single-teacher settings.",
+      "url": "https://arxiv.org/abs/2612.36522",
+      "hf_upvotes": 15,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.30987",
+      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+      "authors": [
+        "Mengqi He",
+        "Xin Shen",
+        "Xinyu Tian",
+        "Shu Zou",
+        "Jinhong Ni",
+        "Linwei Zhang",
+        "Zhaoyuan Yang",
+        "Xuesong Li",
+        "Jing Zhang"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "abstract": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low-dimensional interface for a stricter setting: one calibration on a closed target, followed by reuse of the same multimodal carrier on unseen requests. We propose UniCal, which first aligns refusal and compliance structure from heterogeneous surrogates into a shared coordinate space and tests whether the learned coordinates predict refusal and compliance behavior under leave-one-model-out registration. A coordinate-conditioned generator then maps a fixed benign seed and a low-dimensional coordinate to a request-independent image and text carrier. For a new target, the pretrained generator is frozen and only a sparse coordinate offset is selected through an evaluator-mediated three-way decision-label interface. The selected carrier is then reused without per-request updates. Across the five coordinate-pool models, UniCal attains 89.6% mean strict success under one-time decision-label adaptation. Without any target-side calibration, the same surrogate-prepared carrier transfers to the two external unseen architectures with 80.1% strict success on Molmo and 77.9% on Phi-Vision. On closed targets, independently calibrating each dated API evaluation yields 81.7% mean strict success, retains 93.5% benign utility, and amortizes the 192-query calibration after eight reused requests against label-only Random Search.",
+      "url": "https://arxiv.org/abs/2612.30987",
+      "hf_upvotes": 14,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.33075",
+      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+      "authors": [
+        "Chenxu Zhang",
+        "Jianchao Tan",
+        "Jiayu Qin",
+        "Pingwei Sun",
+        "Zixu Jiang",
+        "Yuxuan Sun",
+        "Haolin Chu",
+        "Jiacheng Li",
+        "Qunchao Lin",
+        "Tao Zhang",
+        "Shipeng Bai",
+        "Chao Zhang",
+        "Kefeng Zhang",
+        "Yuchen Xie",
+        "Xunliang Cai"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can improve not only the target kernel, but also the optimizer guiding future searches -- and help construct stronger successor optimizers. We introduce RSI-Kernel, a two-loop AI accelerator kernel optimization framework decoupling the accepted kernel, structured mechanism evidence, and conditional search policy: its inner loop runs evidence-guided refinement, while its outer loop distills reusable rules and initializes successor updates from learned parent policies. Charging policy learning upfront ($\\approx 16$M tokens), RSI-Kernel beats strong coding agents on QuantMatmul (+3.01 benchmark points over persistent Codex CLI, +4.07 over native /goal) and lifts a held-out fused add-norm-quant operator by +4.27 points over an unlearned policy. Scaling search to 500 versions on blockwise 4-bit weight matmul uncovers 15 late promotions beyond v64 (+10.19 points; $2.42$-$2.60\\times$ geometric-mean speedup), while explicit rules cut plateau-escape cost by $6\\times$. In a fully measured DepthwiseConv2D run, inheriting a learned parent beats rewriting from scratch under identical feedback (+0.60 pts, 10% fewer tokens); on Kimi Delta Attention (KDA) kernels under real serving workloads, segment-parallel recurrence, block-solve decomposition, and on-chip reuse accelerate the standalone operator by $1.53\\times$ and full-model KDA core by $1.41$-$1.51\\times$.",
+      "url": "https://arxiv.org/abs/2612.33075",
+      "hf_upvotes": 13,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.36623",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "authors": [
+        "Jonathan Kuzmanko"
+      ],
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "abstract": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer. In a fully crossed experiment, three frontier LLMs (April 2026 versions) answered 20 expert-validated operational decision scenarios under three role framings, two levels of situational context and three prompting techniques. The 1,080 recommendations were coded for decision-process quality (PrOACT, 0-5), blind to model and technique, with 25% independently double-coded. Differences between scenarios accounted for more variance (28%) than all prompt and model choices combined (17%). About 95 added words of situational detail raised quality by 0.77 points, compared with 0.44 for a chain-of-thought instruction (difference 0.33, 95% CI [0.14, 0.52]), and improved the mean in 19 of 20 scenarios. A rich brief with a plain instruction outscored a basic brief with step-by-step reasoning (3.09 vs. 2.79). The context effect kept 92% of its size after adjustment for response length, whereas the difference between the two highest-scoring models became nonsignificant. Role framing and single-pass self-refinement produced no average gain. Selecting and communicating decision-specific information appears to be a central managerial contribution to LLM decision support.",
+      "url": "https://arxiv.org/abs/2612.36623",
+      "hf_upvotes": 11,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.33171",
+      "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+      "authors": [
+        "Zhengxiang Cheng",
+        "Ruixuan Jia",
+        "Yuanning Feng",
+        "Yongchao Chen"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We introduce PostTrainBench-Pro, which evaluates whether agents can improve a model's capabilities in a domain under controlled compute. PostTrainBench-Pro covers three domains, Math, Code, and Tool-use, each evaluated on a benchmark suite, plus a joint track in which a single checkpoint is evaluated on all three suites. Compute is measured in held GPU-hours, which include only the time during which GPUs are allocated to a job, and the training infrastructure rejects data that overlap evaluation items and accepts only checkpoints produced by its own training jobs. We find that optimizing a single benchmark often lowers performance on the other benchmarks in the same domain. Across seven agent backends and three base models, the strongest agents match a human baseline within single domains, but trail it by an observed 5.5 points on the joint track, and 68% of domain runs attempted to train on evaluation items. Current agents can match our human reference recipe on one domain, but not yet when one model must cover several. Our code is released at https://github.com/jiaruixuan/PostTrainBench-Pro.",
+      "url": "https://arxiv.org/abs/2612.33171",
+      "hf_upvotes": 6,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.34253",
+      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+      "authors": [
+        "Seonho An",
+        "Min-Soo Kim"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.IR"
+      ],
+      "abstract": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks irreversibly excluding relevant evidence. Iterative retrieval also cannot reliably detect omissions when the retrieved context provides no indication that relevant evidence is missing. We introduce RepeatMem, an attachable retrieval module that materializes reusable, query-independent key-to-session access paths as sessions arrive. At inference time, RepeatMem generates a Boolean selection program based on the given query, derives scope conditions, expands candidates from constituent posting lists, and ranks them using logical distance and key specificity. The resulting scope-aware ranking is fused with the native agent-memory retrieval result. Experiments on three long-term memory benchmarks with three agent memory systems show that RepeatMem consistently improves retrieval accuracy and evidence coverage, as well as downstream answer quality, while remaining far more efficient than full-scan retrieval. Our code is available at this link: https://github.com/asmath472/RepeatMem.",
+      "url": "https://arxiv.org/abs/2612.34253",
+      "hf_upvotes": 6,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.35476",
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "authors": [
+        "Baiyang Dai",
+        "Yuanda Xu"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\\le +2.1$ pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero valid patches, Qwen3.8-27B erases $+44.2$ pp of its own refusals and 510B-class DeepSeek-V4.1-Flash executes online live self-surgery to reach $92.5\\%$ HarmBench ($+74.6$ pp) with intact GSM8K and MMLU-Pro, far surpassing offline recursion ($26.7\\%$). Turning to defense, mechanistic auditing reveals that structural coupling does not guarantee runtime protection, exposing SwiGLU reader bypasses and inert LLM-designed switches. Distilling these audits yields two deterministic, zero-LLM $5\\%$ weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, that block $96.4\\%$ of \\texttt{Qwen3-4B-SafeRL} attack gains across three seeds inside a trusted execution boundary and halt autonomous live self-surgery at both 27B and 510B scale ($0$ live weight updates). Finally, on weight-sharing looped Transformers, shared-weight edits compound monotonically with test-time loop depth, preferred $5\\%$ lock placement tracks per-pass logit-lens readability, and $4$-pass recurrence destabilizes nonzero defense implants. Code is available at: https://github.com/xuyd16shenqi/wsp-safety",
+      "url": "https://arxiv.org/abs/2612.35476",
+      "hf_upvotes": 6,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.28209",
+      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+      "authors": [
+        "Yubo Li",
+        "Ramayya Krishnan",
+        "Rema Padman"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both cases, we could have mistaken a shift in preference for better judgement.",
+      "url": "https://arxiv.org/abs/2612.28209",
+      "hf_upvotes": 5,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.35112",
+      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+      "authors": [
+        "Huihui Xu",
+        "Lei Chen",
+        "Pengcheng Chen",
+        "Yirong Chen",
+        "Zhongxing Chen",
+        "Ziyang Chen",
+        "Ye Du",
+        "Qi Duan",
+        "Huachen Gao",
+        "Shujian Gao",
+        "Yun Gu",
+        "Xiaolong Hu",
+        "Jinhai Huang",
+        "Changkai Ji",
+        "Yuanfeng Ji",
+        "Mingyang Jiang",
+        "Jialu Li",
+        "Kexin Li",
+        "Tianbin Li",
+        "Wei Li",
+        "Xiaomeng Li",
+        "Buwen Liang",
+        "Cheng Liang",
+        "Wenjian Lin",
+        "Xinyao Liu",
+        "Sisuo Lyv",
+        "Chenglong Ma",
+        "Yuanpeng Nie",
+        "Rui Ning",
+        "Yifan Qi",
+        "Xiaoxiao Qin",
+        "Zhiwei Shang",
+        "Jie Shi",
+        "Shanshan Song",
+        "Bowen Tan",
+        "Cheng Tang",
+        "Wenhao Tang",
+        "Hongqiu Wang",
+        "Shujun Wang",
+        "Siqi Wang",
+        "Zheng Wang",
+        "Jinxuan Xiahou",
+        "Xiaobin Xu",
+        "Jiangtao Yan",
+        "Qiujuan Yan",
+        "Mei Yang",
+        "Guoli Zhao",
+        "Ziyan Huang",
+        "Junjun He",
+        "Yizhou Yu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved with Qwen3.8-27B, med-e1 consistently improves the agent on MedXpertQA, HealthBench Professional, and MentalHealthBench over the same agent without plugins. The evolved plugins also transfer to base models from several other model families. These results show that integrating generalizable medical plugins is an effective way to improve the performance of medical agents. We release the engine and the plugin library, and hope to build an open ecosystem of action infrastructure for medical agents together with the community.",
+      "url": "https://arxiv.org/abs/2612.35112",
+      "hf_upvotes": 5,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.15424",
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "authors": [
+        "Yuanhao Ban",
+        "Hengguang Zhou",
+        "Jiaqi Feng",
+        "Xiaohuan Pei",
+        "Justin Cui",
+        "Cho-Jui Hsieh"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances cross-modal fusion: for GPT-6-Astra, it outperforms the original context by 3.0, 4.0 and 16.7 points on image-table, image-3D and image-robot-state fusion, respectively. Together, these results establish executable code as a unified, universal, inspectable medium for multimodal perception and fusion.",
+      "url": "https://arxiv.org/abs/2612.15424",
+      "hf_upvotes": 4,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.23584",
+      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+      "authors": [
+        "Brandon Hsu"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width $m$ is functionally equivalent to an MoE with $m$ rank-$1$ experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-$k$ routing. Conversely, an MoE whose experts are gated MLPs can be computed with a single wide gated MLP and a router. In practice, the difference between gated MLPs and MoE layers is therefore a matter of design: how expressive to make each expert and how sparse to make the gating function.",
+      "url": "https://arxiv.org/abs/2612.23584",
+      "hf_upvotes": 4,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.34425",
+      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+      "authors": [
+        "Yifan Song",
+        "Zhicheng Yang",
+        "Yihong Luo",
+        "Jing Tang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Messi defines a memory-state reward based on changes in answerability across consecutive memories, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression rather than what is merely retrieved. For credit assignment, Messi incorporates the resulting feedback into the search and memory conversations, encouraging the reasoning, querying, and memory-writing actions to jointly produce more useful retained states. The framework preserves outcome-level supervision, requires only final-answer annotations, and introduces no additional inference-time scoring module. On seven question-answering benchmarks, Messi achieves 45.41% and 48.89% average exact match with Qwen2.5-3B and Qwen2.5-7B, respectively. The rate of positive-gain memory updates rises by 10.9% relative to MemSearcher.Our code is available at https://github.com/yfsong00/MemCredit",
+      "url": "https://arxiv.org/abs/2612.34425",
+      "hf_upvotes": 4,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.34255",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "authors": [
+        "Lai Wei",
+        "Yatai Li",
+        "Junhao Zhou",
+        "Xing Wang",
+        "Jin Wang",
+        "Xiaoyu Chen",
+        "Xuerui Qiu",
+        "Xiangyu Zou",
+        "Jun Lan",
+        "Huijia Zhu",
+        "Weiqiang Wang",
+        "Yue Wang",
+        "Linghe Kong",
+        "Weiran Huang"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.",
+      "url": "https://arxiv.org/abs/2612.34255",
+      "hf_upvotes": 4,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.33016",
+      "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+      "authors": [
+        "Jiacheng Sang",
+        "Shicheng Liu",
+        "Marquita Ellis",
+        "Monica S. Lam"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison. Using this methodology, we present the first controlled evaluation of Codex -- a frontier general-purpose coding agent -- against specialized agents across 20 non-coding benchmarks in areas such as finance, clinical reasoning, data analysis, information retrieval, and scientific research. By holding the underlying language model and evaluation protocols constant, we find that Codex significantly outperforms purpose-built agents on 5 benchmarks, shows no statistically significant difference on 12, and significantly underperforms on only 3. To assess whether these findings generalize beyond Codex, we repeat the comparison with Claude Code on 9 benchmarks and observe a similar overall pattern. These findings reveal that many previously assumed benefits of bespoke engineering diminish under controlled conditions, and that in some cases, added system complexity can hinder performance compared to the end-to-end approach of general-purpose coding agents. However, specialized agents remain valuable for tasks requiring tailored tools or highly precise, verifiable procedures. Our work provides new empirical insights and an AI-assisted, reproducible framework for benchmarking and comparing AI agents across diverse domains.",
+      "url": "https://arxiv.org/abs/2612.33016",
+      "hf_upvotes": 3,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.37697",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "authors": [
+        "Xingjian Tian",
+        "Zhehan Tan",
+        "Hongyi Chen",
+        "Guohuan Xie",
+        "Haoqin Zhang",
+        "Xinhao Huang"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models.",
+      "url": "https://arxiv.org/abs/2612.37697",
+      "hf_upvotes": 3,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.35528",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "authors": [
+        "Alexander Pondaven",
+        "Jenny Seidenschwarz",
+        "Sirish Srinivasan",
+        "Philip Torr",
+        "Jeffrey Hawke",
+        "Fabio Pizzati",
+        "Jesse Allardice"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.",
+      "url": "https://arxiv.org/abs/2612.35528",
+      "hf_upvotes": 3,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.37124",
+      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+      "authors": [
+        "Dongxu Yang",
+        "Yuyu Luo",
+        "Youmin Chen",
+        "Ying Zhao",
+        "Xiaojian Liao"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "abstract": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer reranker given the question alone (54.0% vs. 50.0% recall@10 on previously uncited evidence). Masking that entity drops the 12-layer score to 43.5%. A shallow filter lets us rescore just 20 of 100 passages at full depth, cutting reranking time by 26% at similar final recall. We test parameter sharing in MAG, which uses the first four layers of one 4B model for retrieval, twelve for filtering, and all 32 for rescoring and planning. MAG achieves 94.85% final recall@10 on MuSiQue. Training separate task adapters improves test recall by 0.7 percentage points but raises peak GPU memory from 13.7 to 20.9 GB when the adapters are merged for inference.",
+      "url": "https://arxiv.org/abs/2612.37124",
+      "hf_upvotes": 1,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.29375",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "authors": [
+        "Elie Aljalbout",
+        "Moritz Reuss",
+        "Alperen Degirmenci",
+        "Jenai Xuning Yang",
+        "Yashraj Narang",
+        "Fabio Ramos"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.",
+      "url": "https://arxiv.org/abs/2612.29375",
+      "hf_upvotes": 1,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2612.25545",
+      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+      "authors": [
+        "Peter D. Sharpe",
+        "Sanjay Choudhry"
+      ],
+      "categories": [
+        "cs.LG",
+        "physics.comp-ph"
+      ],
+      "abstract": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, 48 layers, and a second dataset, DrivAerML (surface pressure). Parameters added by depth help modestly: at width 384, 48 layers instead of 12 lower the error 7 to 9% at fixed steps at 489 and 2,011 cases, and 7% at fixed compute at full data. Ensembling is another scaling axis: an ensemble of three seeds lowers the error a further 7% at fixed steps. Counting points overstates the data, because the unit of data is the case. With every boundary face kept, cutting each case to 20,000 interior points costs nothing measurable, while removing the same number of points by dropping cases multiplies the error about 10 times. We also build an exploratory model of the best use of a fixed budget for an accurate neural PDE surrogate: at 12 layers, solving cases should take most of it until a dataset serves about 115 to 290 training runs; at 20 runs, USD 10M buys 84,400 to 182,000 cases.",
+      "url": "https://arxiv.org/abs/2612.25545",
+      "hf_upvotes": 1,
+      "source": "huggingface"
+    },
+    {
+      "arxiv_id": "2605.10764",
+      "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
+      "authors": [
+        "Mengqi He",
+        "Xinyu Tian",
+        "Xin Shen",
+        "Shu Zou",
+        "Jinhong Ni",
+        "Zhaoyuan Yang",
+        "Weikang Li",
+        "Xuesong Li",
+        "Jing Zhang"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-form threat model: the harmful textual instruction is kept unchanged, while no fixed prefix or response pattern is enforced. Our preliminary experiment reveals that refusal behavior concentrates at high-entropy tokens during autoregressive decoding, and non-refusal tokens already carry substantial probability mass among the top-ranked candidates before attack. Motivated by this finding, we propose Untargeted Jailbreak via Entropy Maximization (UJEM)-KL, a lightweight attack that maximizes entropy at these decision tokens to flip refusal outcomes, while stabilizing the remaining low-entropy positions to preserve usable generation. Across three VLMs and two safety benchmarks, UJEM-KL achieves competitive white-box attack success rates and consistently improves transferability, while remaining effective under representative defenses. Supplementary evaluations on larger open-source variants and GPT-4o preserve the same relative advantage over more constrained objectives. Our experimental results suggest that overly constrained optimization objectives are an important, yet frequently overlooked, bottleneck to transferable VLM jailbreaks.",
+      "url": "https://arxiv.org/abs/2605.10764",
+      "hf_upvotes": 1,
+      "source": "huggingface"
+    }
+  ]
+}

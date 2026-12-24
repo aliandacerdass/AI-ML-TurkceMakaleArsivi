@@ -5,15 +5,15 @@ arXiv'in **cs.LG** (makine öğrenmesi) ve **cs.AI** (yapay zekâ) kategorilerin
 ## Son 7 gün
 
 <!-- SON7 -->
+- [24 Aralık 2026](ozetler/2026/12/2026-12-24.md) · Günlük · 4 makale
 - [23 Aralık 2026](ozetler/2026/12/2026-12-23.md) · Günlük · 4 makale
 - [22 Aralık 2026](ozetler/2026/12/2026-12-22.md) · Günlük · 4 makale
 - [21 Aralık 2026](ozetler/2026/12/2026-12-21.md) · Günlük · 4 makale
 - [19 Aralık 2026](ozetler/2026/12/2026-12-19.md) · Haftalık özet · Haftanın Özeti
 - [17 Aralık 2026](ozetler/2026/12/2026-12-17.md) · Günlük · 4 makale
 - [16 Aralık 2026](ozetler/2026/12/2026-12-16.md) · Günlük · 4 makale
-- [15 Aralık 2026](ozetler/2026/12/2026-12-15.md) · Günlük · 4 makale
 
-Son başarılı çalışma: **22 Aralık 2026** · Tüm günler: [ARSIV.md](ARSIV.md)
+Son başarılı çalışma: **23 Aralık 2026** · Tüm günler: [ARSIV.md](ARSIV.md)
 <!-- /SON7 -->
 
 ## Nasıl çalışır?

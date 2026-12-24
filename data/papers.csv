@@ -257,3 +257,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.18102,2026-12-23,CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery,cs.AI,166,ozetler/2026/12/2026-12-23.md
 2612.33656,2026-12-23,Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality,cs.AI,76,ozetler/2026/12/2026-12-23.md
 2612.35234,2026-12-23,"Keep Moving, Robot",cs.AI,41,ozetler/2026/12/2026-12-23.md
+2612.36899,2026-12-24,WorkX: A Privacy-first and Cost-efficient AI Assistant,cs.AI,97,ozetler/2026/12/2026-12-24.md
+2612.37744,2026-12-24,Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE,cs.LG,39,ozetler/2026/12/2026-12-24.md
+2612.35410,2026-12-24,BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout,cs.AI,35,ozetler/2026/12/2026-12-24.md
+2612.36522,2026-12-24,Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation,cs.LG,15,ozetler/2026/12/2026-12-24.md

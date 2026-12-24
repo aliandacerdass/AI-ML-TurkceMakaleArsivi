@@ -224,6 +224,7 @@
 | steering vector | yönlendirme vektörü | Bloğun çıktısına eklenen sabit vektör |
 | straight-through estimator (STE) | düz geçiş tahmincisi | Nicemleme işleminin türevini birim eşleme sayarak gradyan hesaplayan yöntem |
 | stress test | stres testi | Modeli aşırı ayarlarla (ör. çok yüksek öğrenme hızı) sınama |
+| student model | öğrenci model | Damıtmada öğretmenden öğrenen model |
 | sub-agent | alt ajan | Ana ajanın yönettiği uzman ajan |
 | sublayer | alt katman | Transformer bloğundaki dikkat ya da ileri beslemeli ağ bölümü |
 | subspace | alt uzay | Daha büyük bir vektör uzayının içindeki daha küçük uzay |
@@ -232,6 +233,7 @@
 | surface normal map | yüzey normal haritası | Her pikselde yüzeyin baktığı yönü gösteren görüntü |
 | survey | derleme çalışması | Bir alandaki çalışmaları toplayıp sınıflayan makale |
 | sycophancy | dalkavukluk | Modelin doğruluk yerine kullanıcıya hoş görüneni söylemesi |
+| teacher model | öğretmen model | Damıtmada bilgi aktaran büyük ya da uzman model |
 | terminal agent | terminal ajanı | Komut satırında komut çalıştırarak görev yürüten ajan |
 | test-time scaling | test zamanı ölçekleme | Çıkarımda daha çok hesaplama harcayarak doğruluğu artırma |
 | test-time training (TTT) | test zamanı eğitimi | Çıkarım sırasında model ağırlıklarının güncellenmesi |
