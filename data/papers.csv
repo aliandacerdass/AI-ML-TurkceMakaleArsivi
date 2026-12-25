@@ -261,3 +261,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.37744,2026-12-24,Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE,cs.LG,39,ozetler/2026/12/2026-12-24.md
 2612.35410,2026-12-24,BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout,cs.AI,35,ozetler/2026/12/2026-12-24.md
 2612.36522,2026-12-24,Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation,cs.LG,15,ozetler/2026/12/2026-12-24.md
+2612.37536,2026-12-25,Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents,cs.AI,190,ozetler/2026/12/2026-12-25.md
+2612.32044,2026-12-25,Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning,cs.AI;cs.LG,62,ozetler/2026/12/2026-12-25.md
+2612.34691,2026-12-25,LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation,cs.AI;cs.LG,31,ozetler/2026/12/2026-12-25.md
+2612.38888,2026-12-25,Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training,cs.LG;cs.CL,19,ozetler/2026/12/2026-12-25.md

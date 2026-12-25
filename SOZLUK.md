@@ -8,7 +8,9 @@
 | Bayesian experimental design | Bayesçi deney tasarımı | Beklenen bilgi kazancını en çoklayan deneyi seçme |
 | cache | önbellek | Sık kullanılan veriyi hızlı erişim için tutan bellek |
 | calibration | kalibrasyon | Bir eşik ya da ölçeği örnek veriyle ayarlama |
+| catastrophic forgetting | yıkıcı unutma | Yeni görev öğrenirken eski görevlerde ani başarı kaybı |
 | causal | nedensel | |
+| checkpoint | kontrol noktası | Eğitim sırasında kaydedilen model durumu |
 | classifier-free guidance (CFG) | sınıflandırıcısız yönlendirme | Difüzyon modellerinde koşula uyumu artıran örnekleme tekniği |
 | code generation | kod üretme | Modelin çıktıyı çalıştırılabilir kod olarak üretmesi |
 | code localizer | kod konumlandırıcı | Hatanın bulunduğu dosya ve kod parçalarını bulan model |
@@ -195,6 +197,7 @@
 | reward | ödül | Pekiştirmeli öğrenmede başarı sinyali |
 | reward model | ödül modeli | |
 | rollout | yanıt üretimi | Pekiştirmeli öğrenmede modelin örnek çıktı üretmesi |
+| rollout | tekrarlı üretim | Modelin bir girdiden örneklenen tam çıktı dizisi |
 | router | yönlendirici | Girdiyi uygun modüle ya da yapılandırmaya yönlendiren bileşen |
 | rubric | puanlama ölçütü | Değerlendirmede kullanılan koşul listesi |
 | safety | güvenlik | Zarar doğurabilecek davranışlardan kaçınma |
