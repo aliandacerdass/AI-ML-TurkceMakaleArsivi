@@ -16,9 +16,11 @@
 | code localizer | kod konumlandırıcı | Hatanın bulunduğu dosya ve kod parçalarını bulan model |
 | codebook | kod defteri | Vektör nicemlemede kullanılan temsilci vektörler kümesi |
 | coding agent | kodlama ajanı | Kod yazıp çalıştırarak yazılım görevlerini yürüten ajan |
+| collective intelligence | kolektif zekâ | Ajanların birlikte, bağımsız çalışmayla elde edilemeyeni başarması |
 | constrained decoding | kısıtlı kod çözme | Üretimi çıktı biçimi kurallarıyla sınırlayan, eğitim gerektirmeyen çözme yöntemi |
 | continued pre-training (CPT) | devam eden ön eğitim | Önceden eğitilmiş modelin yeni veriyle ön eğitime devam ettirilmesi |
 | curriculum learning | müfredat öğrenmesi | Örnekleri kolaydan zora ya da kaynağın düzenine göre sıralayarak eğitme |
+| decentralized team | merkezsiz ekip | Kararların tek bir yöneticide toplanmadığı ajan ekibi |
 | denoising | gürültü giderme | Difüzyon ve akış modellerinde örneği adım adım temizleme |
 | diffusion language model | difüzyon dil modeli | Metni soldan sağa değil, gürültü gidererek bloklar hâlinde üreten dil modeli |
 | dimensionality reduction | boyut indirgeme | Veriyi daha az sayıda özellikle temsil etme |
@@ -210,10 +212,12 @@
 | self-evolution | öz-evrim | Modelin kendi ürettiği veriyle tur tur gelişmesi |
 | self-rewriting | öz-yeniden yazma | Modelin kendi ağırlıklarını kendi akıl yürütmesiyle düzenlemesi |
 | self-training | öz-eğitim | Modelin kendi ürettiği veriyle eğitilmesi |
+| shared context | ortak bağlam | Ekip üyelerinin ortak okuduğu ve güncellediği bilgi |
 | sim-to-real gap | simülasyondan gerçeğe fark | Simülasyonda eğitilen modelin gerçekte daha kötü çalışması |
 | simulated annealing | benzetimli tavlama | Sıcaklık düşürerek eniyileme çözümü arayan olasılıksal yöntem |
 | simulation | simülasyon | Gerçek bir sürecin bilgisayarda benzetilmesi |
 | skill search | beceri araması | Ajanın görev sırasında beceri deposundan uygun beceriyi bulması |
+| SMT solver | SMT çözücüsü | Mantıksal formüllerin sağlanabilirliğini denetleyen program |
 | soft prompt | yumuşak istem | Modele girdi olarak verilen, öğrenilebilir sürekli vektör dizisi |
 | sparse attention | seyrek dikkat | Her sorgunun yalnızca seçili token'lara baktığı dikkat türü |
 | sparse autoencoder (SAE) | seyrek otokodlayıcı | Aktivasyonları az sayıda yorumlanabilir özelliğe ayıran model |
