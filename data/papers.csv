@@ -265,3 +265,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.32044,2026-12-25,Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning,cs.AI;cs.LG,62,ozetler/2026/12/2026-12-25.md
 2612.34691,2026-12-25,LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation,cs.AI;cs.LG,31,ozetler/2026/12/2026-12-25.md
 2612.38888,2026-12-25,Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training,cs.LG;cs.CL,19,ozetler/2026/12/2026-12-25.md
+2612.41291,2026-12-28,3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements,cs.SE;cs.AI,232,ozetler/2026/12/2026-12-28.md
+2612.32186,2026-12-28,ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM,cs.AI,78,ozetler/2026/12/2026-12-28.md
+2612.41057,2026-12-28,Nesterov Policy Optimization,cs.LG;cs.CL,14,ozetler/2026/12/2026-12-28.md
+2612.40502,2026-12-28,The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache,cs.LG;cs.CL;cs.DC,15,ozetler/2026/12/2026-12-28.md
