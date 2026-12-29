@@ -39,6 +39,7 @@
 | full-duplex | tam çift yönlü | Dinleme ve konuşmanın aynı anda sürdüğü etkileşim |
 | gain | kazanç | Belleğin başarısız görevleri başarıya çevirme oranı |
 | group relative policy optimization (GRPO) | grup göreli politika optimizasyonu | Ödülleri aynı istemden üretilen grup içinde göreli karşılaştıran politika güncelleme yöntemi |
+| guardrail | koruma bariyeri | Ajanın eylemlerini kurallara göre denetleyen mekanizma |
 | İngilizce | Türkçe | Not |
 |---|---|---|
 | ablation study | ablasyon çalışması | Bileşenleri tek tek çıkararak etkilerini ölçme |
@@ -121,6 +122,7 @@
 | latent action model (LAM) | örtük eylem modeli | Videodan örtük eylemleri çıkaran model |
 | latent communication | örtük iletişim | Ajanların metin yerine gizli durum ya da KV önbellek alışverişi yapması |
 | latent token | örtük token | Kelimeye dönüşmeyen sürekli ara temsil |
+| learning rate | öğrenme oranı | Her güncellemede ağırlıkların ne kadar değişeceğini belirleyen katsayı |
 | linear attention | doğrusal dikkat | Sabit boyutlu yinelemeli durum kullanan dikkat türü |
 | linear probe | doğrusal sonda | İç temsillerden bilgi okumaya çalışan basit doğrusal sınıflandırıcı |
 | LLM judge | LLM hakem | Çıktıları değerlendirmek için kullanılan dil modeli |
@@ -141,6 +143,7 @@
 | mixture of experts (MoE) | uzmanlar karışımı | |
 | model merging | model birleştirme | Ayrı modellerin parametrelerini doğrudan birleştirerek tek model elde etme |
 | model predictive control (MPC) | model öngörülü denetim | Gelecek durumları tahmin edip eylem dizisini planlayan denetim yöntemi |
+| momentum | momentum | Önceki gradyanların birikimiyle güncelleme yönünü yumuşatan terim |
 | multi-agent system | çoklu ajan sistemi | |
 | multi-token prediction (MTP) | çoklu belirteç tahmini | Birden fazla sonraki belirtecin aynı anda tahmin edilmesi |
 | multimodal | çok kipli | Metin + görüntü + ses gibi |
@@ -151,6 +154,7 @@
 | optimizer | optimize edici | Model ağırlıklarını gradyanla güncelleyen algoritma |
 | orchestration | orkestrasyon | Birden çok ajanın görevlerini düzenleme |
 | orchestrator | orkestratör | Çoklu ajan sisteminde görevleri dağıtıp yöneten merkezî bileşen |
+| orthogonalization | dikgenleştirme | Bir matrisi dik (ortogonal) bir yapıya dönüştürme işlemi |
 | out-of-distribution (OOD) | dağılım dışı | Eğitim verisinden belirgin biçimde farklı koşullar |
 | overfitting | aşırı öğrenme | |
 | overthinking | aşırı düşünme | Yeterli bilgi edinildikten sonra da akıl yürütmeye devam etme |

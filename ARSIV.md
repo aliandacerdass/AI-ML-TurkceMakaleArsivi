@@ -4,6 +4,7 @@
 
 ## Aralık 2026
 
+- [29 Aralık 2026](ozetler/2026/12/2026-12-29.md) · Günlük · 4 makale
 - [28 Aralık 2026](ozetler/2026/12/2026-12-28.md) · Günlük · 4 makale
 - [27 Aralık 2026](ozetler/2026/12/2026-12-27.md) · Derin okuma · Derin Okuma: Self-Managing Agent Teams Achieve Collective Intelligence
 - [26 Aralık 2026](ozetler/2026/12/2026-12-26.md) · Haftalık özet · Haftanın Özeti

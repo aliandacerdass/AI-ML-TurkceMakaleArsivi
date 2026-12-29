@@ -269,3 +269,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.32186,2026-12-28,ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM,cs.AI,78,ozetler/2026/12/2026-12-28.md
 2612.41057,2026-12-28,Nesterov Policy Optimization,cs.LG;cs.CL,14,ozetler/2026/12/2026-12-28.md
 2612.40502,2026-12-28,The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache,cs.LG;cs.CL;cs.DC,15,ozetler/2026/12/2026-12-28.md
+2612.34357,2026-12-29,Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule,cs.LG,53,ozetler/2026/12/2026-12-29.md
+2612.37610,2026-12-29,"Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",cs.RO;cs.AI,30,ozetler/2026/12/2026-12-29.md
+2612.39241,2026-12-29,"Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",cs.LG;cs.AI;cs.PL,16,ozetler/2026/12/2026-12-29.md
+2612.37545,2026-12-29,Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training,cs.LG,12,ozetler/2026/12/2026-12-29.md
