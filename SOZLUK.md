@@ -137,6 +137,7 @@
 | memory | bellek | Ajanın oturumlar arası sakladığı bilgi |
 | memory hierarchy | bellek hiyerarşisi | Hızı ve kapasitesi farklı bellek katmanlarının bütünü |
 | memory traffic | bellek trafiği | Hesaplama sırasında bellekten okunan ve belleğe yazılan veri miktarı |
+| mixture-of-experts (MoE) | uzmanlar karışımı | Her girdi için yalnızca bir kısım uzman alt ağın çalıştığı model yapısı |
 | meta-skill | üst beceri | Ajanın başka becerileri bulup yüklemesini sağlayan beceri |
 | metacognition | üstbiliş | Sistemin kendi bilgisini ve sürecini izleyip düzenlemesi |
 | mixture of experts | uzmanlar karışımı | Girdiye göre yalnızca bazı uzman alt ağların çalıştığı yapı |

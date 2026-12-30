@@ -273,3 +273,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.37610,2026-12-29,"Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",cs.RO;cs.AI,30,ozetler/2026/12/2026-12-29.md
 2612.39241,2026-12-29,"Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",cs.LG;cs.AI;cs.PL,16,ozetler/2026/12/2026-12-29.md
 2612.37545,2026-12-29,Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training,cs.LG,12,ozetler/2026/12/2026-12-29.md
+2612.44721,2026-12-30,"LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",cs.AI,66,ozetler/2026/12/2026-12-30.md
+2612.45387,2026-12-30,"Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",cs.LG,33,ozetler/2026/12/2026-12-30.md
+2612.41976,2026-12-30,Real-Time Computer Use Agents with Asymmetric Self-Play,cs.AI,23,ozetler/2026/12/2026-12-30.md
+2612.44397,2026-12-30,ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models,cs.LG;cs.AI,10,ozetler/2026/12/2026-12-30.md
