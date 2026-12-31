@@ -134,6 +134,7 @@
 | low-rank adapter (LoRA) | düşük ranklı adaptör | Ağırlıklara düşük ranklı bir ek öğrenen hafif ince ayar yöntemi |
 | majority voting | çoğunluk oylaması | Bağımsız çözümlerden en sık çıkan cevabı seçme |
 | manipulation | nesne kavrama-taşıma | Robotikte |
+| mean squared error (MSE) | ortalama kare hata | Tahmin ile gerçek değer farkının karesinin ortalaması |
 | memory | bellek | Ajanın oturumlar arası sakladığı bilgi |
 | memory hierarchy | bellek hiyerarşisi | Hızı ve kapasitesi farklı bellek katmanlarının bütünü |
 | memory traffic | bellek trafiği | Hesaplama sırasında bellekten okunan ve belleğe yazılan veri miktarı |
@@ -245,6 +246,7 @@
 | surface normal map | yüzey normal haritası | Her pikselde yüzeyin baktığı yönü gösteren görüntü |
 | survey | derleme çalışması | Bir alandaki çalışmaları toplayıp sınıflayan makale |
 | sycophancy | dalkavukluk | Modelin doğruluk yerine kullanıcıya hoş görüneni söylemesi |
+| teacher forcing | öğretmen zorlaması | Eğitimde modele önceki adımda gerçek çıktıyı girdi olarak verme |
 | teacher model | öğretmen model | Damıtmada bilgi aktaran büyük ya da uzman model |
 | terminal agent | terminal ajanı | Komut satırında komut çalıştırarak görev yürüten ajan |
 | test-time scaling | test zamanı ölçekleme | Çıkarımda daha çok hesaplama harcayarak doğruluğu artırma |
@@ -264,6 +266,7 @@
 | unified multimodal model (UMM) | birleşik çok kipli model | Birden çok kipi (ör. metin ve görüntü) tek model içinde üreten ve anlayan model |
 | unsupervised learning | denetimsiz öğrenme | |
 | value function | değer fonksiyonu | Bir durumdan beklenen toplam ödülü tahmin eden fonksiyon |
+| variance reduction | varyans azaltma | Tahminin rastgele dalgalanmasını düşürme |
 | verifiable reward | doğrulanabilir ödül | Doğruluğu programla kontrol edilebilen ödül |
 | verifier | doğrulayıcı | Bir çıktının doğruluğunu kontrol eden bileşen |
 | video generation model | video üretim modeli | Metin veya görüntü gibi girdilerden video üreten model |

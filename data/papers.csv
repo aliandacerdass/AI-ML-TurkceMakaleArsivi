@@ -277,3 +277,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.45387,2026-12-30,"Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",cs.LG,33,ozetler/2026/12/2026-12-30.md
 2612.41976,2026-12-30,Real-Time Computer Use Agents with Asymmetric Self-Play,cs.AI,23,ozetler/2026/12/2026-12-30.md
 2612.44397,2026-12-30,ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models,cs.LG;cs.AI,10,ozetler/2026/12/2026-12-30.md
+2612.45409,2026-12-31,YiMu: Direct Your Avatar in Real Time with Versatile Control,cs.AI,97,ozetler/2026/12/2026-12-31.md
+2612.44245,2026-12-31,When Agents Can Rewrite Model Weights,cs.AI,89,ozetler/2026/12/2026-12-31.md
+2612.37570,2026-12-31,Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning,cs.LG;cs.AI,17,ozetler/2026/12/2026-12-31.md
+2612.43785,2026-12-31,Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation,cs.LG,9,ozetler/2026/12/2026-12-31.md
