@@ -5,13 +5,13 @@ arXiv'in **cs.LG** (makine öğrenmesi) ve **cs.AI** (yapay zekâ) kategorilerin
 ## Son 7 gün
 
 <!-- SON7 -->
+- [1 Ocak 2027](ozetler/2027/01/2027-01-01.md) · Günlük · 4 makale
 - [31 Aralık 2026](ozetler/2026/12/2026-12-31.md) · Günlük · 4 makale
 - [30 Aralık 2026](ozetler/2026/12/2026-12-30.md) · Günlük · 4 makale
 - [29 Aralık 2026](ozetler/2026/12/2026-12-29.md) · Günlük · 4 makale
 - [28 Aralık 2026](ozetler/2026/12/2026-12-28.md) · Günlük · 4 makale
 - [27 Aralık 2026](ozetler/2026/12/2026-12-27.md) · Derin okuma · Derin Okuma: Self-Managing Agent Teams Achieve Collective Intelligence
 - [26 Aralık 2026](ozetler/2026/12/2026-12-26.md) · Haftalık özet · Haftanın Özeti
-- [25 Aralık 2026](ozetler/2026/12/2026-12-25.md) · Günlük · 4 makale
 
 Son başarılı çalışma: **31 Aralık 2026** · Tüm günler: [ARSIV.md](ARSIV.md)
 <!-- /SON7 -->

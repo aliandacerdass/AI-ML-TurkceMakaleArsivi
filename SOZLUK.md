@@ -174,6 +174,7 @@
 | posterior | sonsal olasılık | Kanıt görüldükten sonra bir cevabın olasılık dağılımı |
 | power law | kuvvet yasası | |
 | preference optimization | tercih optimizasyonu | Tercih edilen ve edilmeyen yanıt çiftleriyle eğitim (ör. DPO) |
+| prefix tree | önek ağacı | Ortak başlangıç adımlarını paylaşan dizileri dal dal gösteren ağaç yapısı |
 | pretraining | ön eğitim | |
 | principal component analysis (PCA) | temel bileşen analizi | Varyansı en çok koruyan yönlere indirgeme |
 | process supervision | süreç denetimi | Yalnızca sonucu değil ara adımları da değerlendiren denetim sinyali |
@@ -217,6 +218,7 @@
 | self-distillation | öz-damıtma | Aynı modelin hem öğretmen hem öğrenci rolü |
 | self-evolution | öz-evrim | Modelin kendi ürettiği veriyle tur tur gelişmesi |
 | self-rewriting | öz-yeniden yazma | Modelin kendi ağırlıklarını kendi akıl yürütmesiyle düzenlemesi |
+| self-supervised learning | öz-denetimli öğrenme | Etiket yerine verinin kendisinden türetilen hedeflerle öğrenme |
 | self-training | öz-eğitim | Modelin kendi ürettiği veriyle eğitilmesi |
 | shared context | ortak bağlam | Ekip üyelerinin ortak okuduğu ve güncellediği bilgi |
 | sim-to-real gap | simülasyondan gerçeğe fark | Simülasyonda eğitilen modelin gerçekte daha kötü çalışması |

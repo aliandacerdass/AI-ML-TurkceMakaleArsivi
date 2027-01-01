@@ -281,3 +281,7 @@ arxiv_id,tarih,title,categories,hf_upvotes,dosya
 2612.44245,2026-12-31,When Agents Can Rewrite Model Weights,cs.AI,89,ozetler/2026/12/2026-12-31.md
 2612.37570,2026-12-31,Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning,cs.LG;cs.AI,17,ozetler/2026/12/2026-12-31.md
 2612.43785,2026-12-31,Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation,cs.LG,9,ozetler/2026/12/2026-12-31.md
+2612.47164,2027-01-01,WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations,cs.AI,108,ozetler/2027/01/2027-01-01.md
+2612.45391,2027-01-01,Reelvolve: Recursively Self-Evolving Code-Video Agents,cs.AI,76,ozetler/2027/01/2027-01-01.md
+2612.47620,2027-01-01,Learning the dynamics of clinical trajectories during hospitalization,cs.AI,65,ozetler/2027/01/2027-01-01.md
+2612.48633,2027-01-01,Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use,cs.LG,43,ozetler/2027/01/2027-01-01.md
